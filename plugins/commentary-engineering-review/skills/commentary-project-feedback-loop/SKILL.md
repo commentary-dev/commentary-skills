@@ -14,3 +14,5 @@ For requested content changes, inspect current collaboration settings and the ex
 Refetch current versions before each mutation. Changed package/source/evidence/requirement targets make prior acceptance historical or stale. Request a new eligible human Decision; never impersonate a reviewer, approve your own work, import a receipt or infer consent from conversation, timeout or agent Fulfillment. Fulfillment reports remain self-reported; existing submit-revision/request-approval/async skills retain their authority.
 
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated feedback workflow and its limits.
+
+For requested Change work, read [additive Change workflow](references/change-workflow.md). It preserves this skill's existing entry point and authority.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commentary Independent Assessment"
+  short_description: "Assess exact Change scope with finite leases"
+  default_prompt: "Use $commentary-independent-assessment to assess this exact authorized Change target."

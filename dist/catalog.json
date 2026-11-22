@@ -654,6 +654,27 @@
         "short_description": "Build navigable diagrams backed by exact source",
         "default_prompt": "Use $build-reviewable-architecture-walkthroughs to prepare a readable, evidence-backed project review."
       }
+    },
+    {
+      "name": "commentary-independent-assessment",
+      "displayName": "Commentary Independent Assessment",
+      "category": "projects-technical",
+      "source": "skills/commentary-independent-assessment",
+      "targets": [
+        "codex",
+        "copilot",
+        "claude-code",
+        "openclaw"
+      ],
+      "version": "0.1.0",
+      "summary": "Assess exact Change targets with finite leases.",
+      "slug": "commentary-independent-assessment",
+      "description": "Perform an authorized finite Commentary agent assessment against exact Change requirements and source, recover leases and publish attributed results; never human Decisions or deployment approval.",
+      "interface": {
+        "display_name": "Commentary Independent Assessment",
+        "short_description": "Assess exact Change scope with finite leases",
+        "default_prompt": "Use $commentary-independent-assessment to assess this exact authorized Change target."
+      }
     }
   ],
   "plugins": [
@@ -819,6 +840,7 @@
         "human-in-the-loop"
       ],
       "skills": [
+        "commentary-independent-assessment",
         "commentary-review-package-creation",
         "commentary-engineering-project-review",
         "commentary-project-feedback-loop",

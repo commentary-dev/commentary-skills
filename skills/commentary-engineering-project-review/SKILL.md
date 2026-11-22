@@ -16,3 +16,5 @@ Define acceptance requirements and actor-attributed claims. Attach inert reports
 Read [guide review](references/guide-review.md) for Questions, saved-visit comparisons, collaboration gates and acceptance scope.
 
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated evidence workflow and its limits.
+
+For requested Change work, read [additive Change workflow](references/change-workflow.md). It preserves this skill's existing entry point and authority.

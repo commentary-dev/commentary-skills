@@ -282,3 +282,12 @@ Choose useful records, fields and native views.
 - Targets: `codex`, `copilot`, `claude-code`, `openclaw`
 
 Build navigable diagrams backed by exact source.
+
+## Commentary Independent Assessment
+
+- Name: `commentary-independent-assessment`
+- Version: `0.1.0`
+- Source: `skills/commentary-independent-assessment`
+- Targets: `codex`, `copilot`, `claude-code`, `openclaw`
+
+Assess exact Change targets with finite leases.

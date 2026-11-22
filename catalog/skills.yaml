@@ -247,3 +247,11 @@ skills:
     version: 0.1.0
     summary: Build navigable diagrams backed by exact source.
     slug: build-reviewable-architecture-walkthroughs
+  - name: commentary-independent-assessment
+    displayName: Commentary Independent Assessment
+    category: projects-technical
+    source: skills/commentary-independent-assessment
+    targets: [codex, copilot, claude-code, openclaw]
+    version: 0.1.0
+    summary: Assess exact Change targets with finite leases.
+    slug: commentary-independent-assessment

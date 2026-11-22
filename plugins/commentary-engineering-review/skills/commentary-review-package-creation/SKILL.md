@@ -12,3 +12,5 @@ When filesystem/terminal capability exists, use the dedicated package CLI collec
 MCP-only operation uses bounded literal manifest/assets via discovered prepare/chunk/status/finalize/publish operations. If uploads are unavailable, return the prepared portable bundle with an unsupported-capability diagnostic. Confirm byte/hash receipts and immutable revision readiness before calling publication complete. Resume interrupted transfers from server status, preserving the original bytes, offsets and keys.
 
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated package workflow and its limits.
+
+For requested Change work, read [additive Change workflow](references/change-workflow.md). It preserves this skill's existing entry point and authority.
