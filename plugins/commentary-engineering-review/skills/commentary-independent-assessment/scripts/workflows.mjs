@@ -6,6 +6,7 @@ import { createHash } from "node:crypto";
 export const OPERATIONS = [
   "getChange",
   "getChangeRevision",
+  "planChangeExpectations",
   "getChangeExpectations",
   "snapshotChangeExpectations",
   "attachProjectEvidence",
@@ -83,6 +84,11 @@ export function createWorkflows({ call, workspaceId, intent, journal = {}, persi
     return current;
   };
   return {
+    async plan(input = {}) {
+      if (input.workspaceId !== undefined && input.workspaceId !== workspaceId)
+        throw new Error("Select the explicitly granted planning workspace.");
+      return (await read("planChangeExpectations", { ...input, workspaceId })).data;
+    },
     async publishEvidence({ target, title, result = "unknown", report }) {
       await change(target.changeId);
       return (
@@ -95,7 +101,7 @@ export function createWorkflows({ call, workspaceId, intent, journal = {}, persi
         })
       ).data;
     },
-    async prepare({ changeId, revisionId, selected = [], targets = [] }) {
+    async prepare({ changeId, revisionId, selected = [], targets = [], checklistBindings }) {
       await change(changeId);
       const revision = (
         await read("getChangeRevision", { changeId, revisionId, compositionVersion: 2 })
@@ -113,7 +119,8 @@ export function createWorkflows({ call, workspaceId, intent, journal = {}, persi
         await write(
           "prepare",
           "prepareChangeReview",
-          { changeId, revisionId, snapshotId: snapshot.id, selected, targets },
+          { changeId, revisionId, snapshotId: snapshot.id, selected, targets,
+            ...(checklistBindings !== undefined ? { checklistBindings } : {}) },
           await change(changeId),
         )
       ).data;

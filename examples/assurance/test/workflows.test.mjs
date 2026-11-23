@@ -27,3 +27,32 @@ test('ASSURANCE-017 SDK discovery stops before dispatch on revocation',async()=>
  const call=sdkCaller({changes:{capabilities:async()=>({data:{data:{operations:[]}}})}},[{operationId:'claimAssessment',group:'assessments',action:'claim'}]);
  await assert.rejects(call('claimAssessment',{}),/lacks this capability/);
 });
+
+test('ASSURANCE-003 plans without writes and carries exact checklist bindings into preparation', async () => {
+ const calls = [], persisted = [];
+ const workspaceId = 'fixture-workspace';
+ const target = { resource: { type: 'draft_review', id: 'fixture-draft' }, revisionId: 'fixture-draft-version', sha256: 'a'.repeat(64) };
+ const checklistBindings = [{request: {profileVersionId: 'published-profile', kind: 'material', index: 0}, target}];
+ const check = createWorkflows({workspaceId, intent: 'fixture-checklist', persist: async journal => persisted.push(journal), call: async (op, input, options) => {
+   calls.push({op, input, options});
+   if (op === 'planChangeExpectations') return {data: {state: 'fixture-uncertain'}};
+   if (op === 'getChange') return {data: {initialWorkspaceId: workspaceId}, etag: '"fixture-change:v2"'};
+   if (op === 'getChangeRevision') return {data: {version: 1}};
+   if (op === 'getChangeExpectations') return {data: {sha256: 'b'.repeat(64)}};
+   if (op === 'snapshotChangeExpectations') return {data: {id: 'fixture-snapshot'}};
+   assert.equal(op, 'prepareChangeReview');
+   return {data: {state: 'prepared', receipt: {changeRevision: 'fixture-checkpoint', expectationSnapshot: 'fixture-snapshot', requirements: [], selected: [], targets: [target]}}};
+ }});
+ const intended = {repositories: [{repositoryId: 'fixture-repository', pathsComplete: false}], repositoriesComplete: false};
+ assert.deepEqual(await check.plan(intended), {state: 'fixture-uncertain'});
+ assert.deepEqual(calls[0].input, {...intended, workspaceId});
+ assert.equal(calls[0].options.idempotencyKey, undefined);
+ assert.equal(persisted.length, 0);
+ await assert.rejects(check.plan({workspaceId: 'other-workspace'}), /explicitly granted planning workspace/);
+ assert.equal(calls.length, 1);
+ await check.prepare({changeId: 'fixture-change', revisionId: 'fixture-checkpoint', targets: [target], checklistBindings});
+ const prepared = calls.at(-1);
+ assert.deepEqual(prepared.input.checklistBindings, checklistBindings);
+ assert.equal(prepared.options.etag, '"fixture-change:v2"');
+ assert.equal(prepared.options.idempotencyKey, 'fixture-checklist:prepare');
+});

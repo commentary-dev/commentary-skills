@@ -18,6 +18,24 @@ MCP uses its family/action/input plus `etag` and `idempotencyKey`. Never put tok
 in JSON payloads or command arguments. The installed CLI's `assurance` recipes
 accept exact steps and private receipt files; consult its current `--help`.
 
+## Plan before implementation
+
+Use `plan({repositories, repositoriesComplete, classification})` with the
+granted workspace. Each repository can declare `paths` and `pathsComplete`.
+Pass classification and coverage only when known. The read-only plan reports
+unknowns and requested materials, evidence and questions. It does not publish
+a Change or record acceptance.
+
+When the source is captured, read the exact checkpoint's effective checklist.
+For `prepare({changeId, revisionId, targets, checklistBindings})`, identify each
+requested material or question by its published `profileVersionId`, `kind` and
+zero-based `index`. Use a submitted exact target or one already in the submitted
+guide. Keep an unresolved question open. Refetch authorized published facts
+instead of treating a planned match or supplied artifact as verified evidence.
+
+For a configured server that advertises the operation, the CLI equivalent is
+`commentary --json --workspace workspace-1 expectations plan --file intended-work.json`.
+
 ## Six journeys
 
 1. Human specialist: `prepare({changeId, revisionId})`, then
