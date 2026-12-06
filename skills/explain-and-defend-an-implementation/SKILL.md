@@ -14,3 +14,5 @@ Inspect source selectively around claims and risks. Avoid mandatory line-by-line
 For requested transport use commentary-engineering-project-review, commentary-review-package-creation or commentary-project-feedback-loop when available. Never fabricate human receipts or initiate external Git actions because a design was accepted.
 
 Read [evidence and tradeoffs](references/evidence-and-tradeoffs.md) when forming a claim; see [worked example](references/worked-example.md) for an objection and correction.
+
+In an exact Review, put durable claims, provenance and supporting evidence in Expectations & evidence. Link to them from the guide where they help the reader. Use an authorized Review conversation to discuss uncertainty and propose a supported update.

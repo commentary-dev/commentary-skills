@@ -12,3 +12,5 @@ When filesystem/terminal capability exists, use the dedicated package CLI collec
 MCP-only operation uses bounded literal manifest/assets via discovered prepare/chunk/status/finalize/publish operations. If uploads are unavailable, return the prepared portable bundle with an unsupported-capability diagnostic. Confirm byte/hash receipts and immutable revision readiness before calling publication complete. Resume interrupted transfers from server status, preserving the original bytes, offsets and keys.
 
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated package workflow and its limits.
+
+To use a package in a guided Review, first verify the published exact package revision and digest. Use that revision as a Review target and write the navigation and narrative in the Review’s authored Markdown guide. Publishing a package alone does not create a Review.

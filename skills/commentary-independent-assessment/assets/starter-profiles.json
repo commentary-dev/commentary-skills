@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "automaticPolicy": false,
+  "profiles": [
+    {
+      "id": "architecture",
+      "limitation": "No omitted dependency path is covered by a diagram alone.",
+      "content": {
+        "perspective": "architecture",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "Which boundaries and failure paths changed?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Architecture/data-flow map and exact source paths"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    },
+    {
+      "id": "security",
+      "limitation": "Passing sampled attacks does not prove absence of vulnerabilities.",
+      "content": {
+        "perspective": "security",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "Can an unauthorized actor cross a trust boundary?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Threat model, denied-access tests and exact scope"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    },
+    {
+      "id": "database-migrations",
+      "limitation": "A fixture does not prove production data shape or capacity.",
+      "content": {
+        "perspective": "database-migrations",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "Can upgrade, rollback and concurrent writers preserve data?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Disposable migration, lock and recovery measurements"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    },
+    {
+      "id": "api-compatibility",
+      "limitation": "Unexecuted client versions remain unknown.",
+      "content": {
+        "perspective": "api-compatibility",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "Which existing consumers and wire shapes are affected?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Frozen contracts and old/new consumer results"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    },
+    {
+      "id": "privacy",
+      "limitation": "An inspected endpoint is not an exhaustive data-flow inventory.",
+      "content": {
+        "perspective": "privacy",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "What personal data is collected, retained, exported or erased?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Data inventory, telemetry and retention tests"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    },
+    {
+      "id": "performance",
+      "limitation": "Small samples do not establish production percentiles or scale.",
+      "content": {
+        "perspective": "performance",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "What is the measured workload and regression budget?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Exact workload, environment and latency/resource measurements"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    },
+    {
+      "id": "accessibility",
+      "limitation": "Automated scans do not establish complete accessibility.",
+      "content": {
+        "perspective": "accessibility",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "Can users complete the task by keyboard and assistive technology?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Named viewport, keyboard, focus and assistive-technology results"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    },
+    {
+      "id": "business-behavior",
+      "limitation": "Example success does not establish all business cases or human acceptance.",
+      "content": {
+        "perspective": "business-behavior",
+        "purpose": "Optional customizable review starter; select scope and criteria before use.",
+        "questions": [
+          "Does the requested outcome hold through failure and recovery?"
+        ],
+        "evidenceKinds": [
+          "report",
+          "source"
+        ],
+        "acceptanceCriteria": [
+          "Acceptance examples, exact requirements and observed outcomes"
+        ],
+        "reviewerCriteria": "Select a currently eligible reviewer; names alone do not establish independence.",
+        "conditions": []
+      }
+    }
+  ]
+}

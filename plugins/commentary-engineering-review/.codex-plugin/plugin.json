@@ -39,7 +39,7 @@
     "privacyPolicyURL": "https://commentary.dev/legal/privacy",
     "termsOfServiceURL": "https://commentary.dev/legal/terms",
     "defaultPrompt": [
-      "Choose the installed skill that matches my requested outcome from commentary-review-package-creation, commentary-engineering-project-review, commentary-project-feedback-loop, design-effective-project-reviews, explain-and-defend-an-implementation, build-reviewable-architecture-walkthroughs, commentary-request-approval, commentary-submit-revision, review-agentic-plans. Preserve the requested scope; a Project or publication is optional."
+      "Choose the installed skill that matches my requested outcome from commentary-independent-assessment, commentary-review-package-creation, commentary-engineering-project-review, commentary-project-feedback-loop, design-effective-project-reviews, explain-and-defend-an-implementation, build-reviewable-architecture-walkthroughs, commentary-request-approval, commentary-submit-revision, review-agentic-plans. Preserve the requested scope; a Project or publication is optional."
     ],
     "brandColor": "#2563EB"
   }

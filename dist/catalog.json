@@ -541,13 +541,13 @@
         "openclaw"
       ],
       "version": "0.1.0",
-      "summary": "Prepare Review guides with pinned source and honest evidence.",
+      "summary": "Prepare exact Reviews with optional guidance and honest evidence.",
       "slug": "commentary-engineering-project-review",
-      "description": "Prepare or inspect an engineering Review guide (Project Review Session) with pinned source, multiple PRs, requirements and truthful evidence; compare exact revisions and request scoped human acceptance.",
+      "description": "Prepare or inspect an exact engineering Review with optional expectations, ordered material and truthful evidence; compare immutable versions and request scoped human feedback or response.",
       "interface": {
         "display_name": "Commentary Engineering Project Review",
-        "short_description": "Prepare Review guides with exact evidence",
-        "default_prompt": "Use $commentary-engineering-project-review to prepare or inspect a Review guide with pinned source and honest evidence within the authorized workspace and exact current versions."
+        "short_description": "Prepare exact Reviews with optional guidance",
+        "default_prompt": "Use $commentary-engineering-project-review to prepare or inspect a Review with pinned source, optional Expectations and honest evidence within the authorized workspace and exact current versions."
       }
     },
     {
@@ -564,11 +564,11 @@
       "version": "0.1.0",
       "summary": "Revise feedback without carrying acceptance.",
       "slug": "commentary-project-feedback-loop",
-      "description": "Respond to assigned Review guide investigations or address Commentary Project feedback with exact context, immutable corrections and scoped human acceptance requests; not self-approval.",
+      "description": "Answer Review conversations or run a dedicated always-on Review responder. Address exact Commentary feedback and request scoped human responses.",
       "interface": {
         "display_name": "Commentary Project Feedback Loop",
-        "short_description": "Revise feedback without carrying acceptance",
-        "default_prompt": "Use $commentary-project-feedback-loop to revise feedback without carrying acceptance within the authorized workspace and exact current versions."
+        "short_description": "Answer Reviews or run a dedicated responder",
+        "default_prompt": "Use $commentary-project-feedback-loop to answer exact Review conversations or set up a dedicated always-on responder."
       }
     },
     {
@@ -653,6 +653,27 @@
         "display_name": "Build Reviewable Architecture Walkthroughs",
         "short_description": "Build navigable diagrams backed by exact source",
         "default_prompt": "Use $build-reviewable-architecture-walkthroughs to prepare a readable, evidence-backed project review."
+      }
+    },
+    {
+      "name": "commentary-independent-assessment",
+      "displayName": "Commentary Independent Assessment",
+      "category": "projects-technical",
+      "source": "skills/commentary-independent-assessment",
+      "targets": [
+        "codex",
+        "copilot",
+        "claude-code",
+        "openclaw"
+      ],
+      "version": "0.1.0",
+      "summary": "Assess exact Review or Change targets with finite leases.",
+      "slug": "commentary-independent-assessment",
+      "description": "Perform an authorized finite Commentary agent assessment against exact Review expectations and exact source, recover leases and publish attributed results; never human Decisions or deployment approval.",
+      "interface": {
+        "display_name": "Commentary Independent Assessment",
+        "short_description": "Assess exact Review scope with finite leases",
+        "default_prompt": "Use $commentary-independent-assessment to assess this exact authorized Review or Change target."
       }
     }
   ],
@@ -819,6 +840,7 @@
         "human-in-the-loop"
       ],
       "skills": [
+        "commentary-independent-assessment",
         "commentary-review-package-creation",
         "commentary-engineering-project-review",
         "commentary-project-feedback-loop",

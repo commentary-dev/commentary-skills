@@ -10,7 +10,7 @@ Use Inbox for a durable answer, not implicit permission for another action. Read
 ## Create a useful question
 
 1. Identify the accessible Resource and the person addressed by the configured grant. External creation addresses the credential owner; do not invent recipient or team-routing fields. Discover an existing correlated request before creating another.
-2. Write one bounded question with necessary facts, why an answer is needed, and any meaningful deadline. Use an `answer` action for free text or `choose` for a finite choice. Use `design-effective-interactions` for request design when available.
+2. Write one bounded question with necessary facts, why an answer is needed, and any meaningful deadline. Use `answer` for text or set its `payload.answerType` to `number` or `date` when one value is needed. Use `choose` for a finite choice. A direct request needs a usable response or authorized destination; an informational update can omit actions. Group mutually exclusive actions with one `payload.responseAlternatives` key and leave independent requests open. Use `design-effective-interactions` for request design when available.
 3. Create with stable correlation and an idempotency key for this exact request. CLI `--file` contains the content object; HTTP receives the Resource/content envelope. MCP receives `idempotencyKey`; correlation belongs in transport metadata, not an invented tool argument.
 
 Example content file:
@@ -40,6 +40,6 @@ Poll for the requested response with bounded Decision reads. MCP `status` is onl
 
 Refetch after waiting and check the receipt's revision and server-assigned action id. `answer`, `choose`, and `acknowledge` are informational outcomes, not execution approval. Privacy-safe agent receipts may omit response values; retrieve permitted revision-bound messages/context and report unavailable or purged answer content rather than guessing it.
 
-An ordinary Reply can discuss the request without completing its requested response. Read typed feedback before deciding whether an immutable revision is needed; use `commentary-submit-revision` for a proposal change. Rejection stops that proposal. Timeout returns the durable handle without inferring an answer or canceling the request.
+An ordinary Reply or a clarifying question leaves the requested response open. A reply to an explicitly requested feedback action completes that action. A new proposal version needs a new response. If an unchanged answer is still pending and the sender is authorized, refetch the current revision and ETag before `interaction remind`. Respect the existing post, snooze and dismissal. Read typed feedback before deciding whether an immutable revision is needed; use `commentary-submit-revision` for a proposal change. Rejection stops that proposal. Timeout returns the durable handle without inferring an answer or canceling the request.
 
 Future guidance is separate from the current answer. Creating-agent-only acknowledgment proves receipt, not learning or application. Later external execution needs established exact-action authorization and current approval evidence where approval is required. Fulfillment remains self-reported and unverified.

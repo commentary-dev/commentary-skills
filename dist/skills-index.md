@@ -236,7 +236,7 @@ Publish immutable document walkthroughs.
 - Source: `skills/commentary-engineering-project-review`
 - Targets: `codex`, `copilot`, `claude-code`, `openclaw`
 
-Prepare Review guides with pinned source and honest evidence.
+Prepare exact Reviews with optional guidance and honest evidence.
 
 ## Commentary Project Feedback Loop
 
@@ -282,3 +282,12 @@ Choose useful records, fields and native views.
 - Targets: `codex`, `copilot`, `claude-code`, `openclaw`
 
 Build navigable diagrams backed by exact source.
+
+## Commentary Independent Assessment
+
+- Name: `commentary-independent-assessment`
+- Version: `0.1.0`
+- Source: `skills/commentary-independent-assessment`
+- Targets: `codex`, `copilot`, `claude-code`, `openclaw`
+
+Assess exact Review or Change targets with finite leases.
