@@ -25,6 +25,14 @@ A plain reply carries `message`, `citations`, and `mentions`. For a human reques
 
 Use HTTP `GET/POST /api/v1/conversations` or MCP `commentary_conversations` when supported. Read by thread or invitation, and send with the same body-level `retry` key for an identical reply. Keep assigned Decision questions and approval actions in their formal workflow. Conversation replies convey advice or evidence.
 
+## Plan from a Review Guide
+
+When a person selects **Ask agent to draft a decision** in a Guide conversation, handle `decision-draft` in the originating Review thread. Read the cited revision and passage. Reply with the question as the draft title, the tradeoffs and evidence in its body, and the exact proposed wording as its recommendation. Reuse the request ID and target in the structured work reply. The person opens **Review draft**, can edit it, and chooses whether to save or open the Decision. The case and originating Review share that thread, so reply in the original thread with its existing audience.
+
+For an authorized planning register, send `action: "import"` with a stable `register`, optional `project`, and up to 30 items with stable `key` and `terms`. Preserve exact Review origins on the individual terms. Use `decision case import` if it appears in the installed CLI, or use the authorized HTTP or MCP operation. Check every item result. For a draft update, use its returned case version. Open cases through their dedicated action only when requested. Scoped approvals stay in the human workspace queue.
+
+For a declared Decision effect, read the outcome and target before updating material. Report the actual source revision with `action: "report_effect"` and its exact case version, outcome ID, and effect ID. Use `decision case report-effect` when available. A person verifies the result against the approved wording. A later change to that same section can require a fresh check while retaining the original outcome.
+
 ## Use a Decision case
 
 Discover assigned questions with `decision case list --assigned`. Read `decision case get CASE` for the current case `version`, proposal `revision`, terms, and authorized actions. Use `create` for a draft, `open` to send its requests, `amend` against the current version, and `contribute` with both current `--expected-version` and exact `--revision`. Pin origin, alternatives and evidence as available. Use the authorized browser controls for approvals, ballots and human verification.
