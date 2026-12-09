@@ -4,7 +4,7 @@ skills:
     category: inbox-technical
     source: skills/commentary-ask-human
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.2.0
+    version: 0.2.1
     summary: Create a durable Inbox question when a response must survive the current chat.
     slug: commentary-ask-human
   - name: commentary-request-approval
@@ -12,7 +12,7 @@ skills:
     category: inbox-technical
     source: skills/commentary-request-approval
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.2.0
+    version: 0.2.1
     summary: Request a human Decision bound to an exact proposal and consequence.
     slug: commentary-request-approval
   - name: commentary-submit-revision
@@ -36,7 +36,7 @@ skills:
     category: inbox-technical
     source: skills/commentary-async-workflow
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.2.0
+    version: 0.2.1
     summary: Orchestrate a durable Interaction across polling, Decision, revision, and fulfillment.
     slug: commentary-async-workflow
   - name: commentary-inbox-triage
@@ -44,7 +44,7 @@ skills:
     category: inbox-technical
     source: skills/commentary-inbox-triage
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
+    version: 0.1.1
     summary: Inspect authorized Inbox attention and route work to canonical Resources.
     slug: commentary-inbox-triage
   - name: commentary-workspace
@@ -52,15 +52,15 @@ skills:
     category: inbox-technical
     source: skills/commentary-workspace
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
-    summary: Discover granted workspace Resources and team queues; link and rename authorized reviews.
+    version: 0.2.0
+    summary: Discover granted workspace work, conversations, Decision cases, and Knowledge curation.
     slug: commentary-workspace
   - name: design-effective-interactions
     displayName: Design Effective Interactions
     category: inbox-practice
     source: skills/design-effective-interactions
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
+    version: 0.1.1
     summary: Design clear notifications, durable questions, choices, and exact approval requests.
     slug: design-effective-interactions
   - name: commentary-draft-review
@@ -68,7 +68,7 @@ skills:
     category: review-technical
     source: skills/commentary-draft-review
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.1
+    version: 0.1.2
     summary: Use the Commentary CLI for live collaborative review of local text artifacts.
     slug: commentary-draft-review
   - name: commentary-live-preview-review
@@ -76,7 +76,7 @@ skills:
     category: review-technical
     source: skills/commentary-live-preview-review
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.1
+    version: 0.1.2
     summary: Set up Commentary Live Preview Reviews and address live web app comments.
     slug: commentary-live-preview-review
   - name: commentary-pr-review
@@ -84,7 +84,7 @@ skills:
     category: review-technical
     source: skills/commentary-pr-review
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.1
+    version: 0.1.2
     summary: Operate rendered GitHub PR reviews with explicit provider and revision boundaries.
     slug: commentary-pr-review
   - name: review-agentic-plans
@@ -132,7 +132,7 @@ skills:
     category: forms-technical
     source: skills/commentary-form-results
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
+    version: 0.1.1
     summary: Fetch, poll, normalize, and export Commentary Forms results.
     slug: commentary-form-results
   - name: commentary-form-result-visualizations
@@ -148,7 +148,7 @@ skills:
     category: research-technical
     source: skills/commentary-research-workflow
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.1
+    version: 0.1.2
     summary: Operate source-backed Commentary Research Studies through MCP and Draft Review.
     slug: commentary-research-workflow
   - name: design-product-research
@@ -164,7 +164,7 @@ skills:
     category: projects-technical
     source: skills/commentary-project-management
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
+    version: 0.1.1
     summary: Organize Projects and linked Resources.
     slug: commentary-project-management
   - name: commentary-tracker-creation
@@ -212,7 +212,7 @@ skills:
     category: projects-technical
     source: skills/commentary-project-feedback-loop
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
+    version: 0.1.1
     summary: Revise feedback without carrying acceptance.
     slug: commentary-project-feedback-loop
   - name: design-effective-project-reviews

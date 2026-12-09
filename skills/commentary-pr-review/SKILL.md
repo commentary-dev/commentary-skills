@@ -27,3 +27,7 @@ When Project association is requested, use `commentary-project-management` if in
 ## Polls and Consensus on any review
 
 Read [the collaboration workflow](references/review-collaboration.md) before using polls, decisions, blockers or review readiness. These are optional review features, not content-source types. New reviews default both off; never reset an existing review's settings when opening it.
+
+## Carry source evidence into workspace work
+
+Use `commentary-workspace` when PR feedback requires a governing choice or correction to shared guidance. Cite the exact Review and provider revision with the authorized source anchor. Follow the linked Decision or Knowledge suggestion back to the PR Review and record artifact feedback in the native Review.

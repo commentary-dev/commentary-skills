@@ -37,3 +37,7 @@ Read [references/mcp-workflow.md](references/mcp-workflow.md) for action routing
 ## Optional Project association
 
 When Project association is requested, use `commentary-project-management` if installed; discover the destination Project and original Resource independently and link only through an advertised authorized operation. For requested package or Review guide revisions, use `commentary-project-feedback-loop` if installed; preserve exact targets and keep human acceptance separate. Without those skills, inspect available operation schemas or return the prepared artifact and missing capability. A Project is optional, and linking never grants source access.
+
+## Cite findings in a Decision or Knowledge suggestion
+
+When authorized findings inform a workspace Decision or propose a Knowledge correction, link the exact study revision and the permitted finding or aggregate. Retain relevant limitations and publication permissions when linking back from the receiving workflow.

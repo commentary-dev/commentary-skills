@@ -18,6 +18,8 @@ Download the ZIP for the capability you want from the latest GitHub Release. The
 | Commentary Review | Draft, PR, and live-preview reviews with optional Polls and Consensus | `https://github.com/commentary-dev/commentary-skills/releases/latest/download/commentary-review-cowork.zip` |
 | Commentary Forms | Form creation, rendering, results, and design practice | `https://github.com/commentary-dev/commentary-skills/releases/latest/download/commentary-forms-cowork.zip` |
 | Commentary Research | Research study operations and product-research practice | `https://github.com/commentary-dev/commentary-skills/releases/latest/download/commentary-research-cowork.zip` |
+| Commentary Projects | Projects, Trackers, custom renderers, and workspace workflows | `https://github.com/commentary-dev/commentary-skills/releases/latest/download/commentary-projects-cowork.zip` |
+| Commentary Engineering Review | Exact reviews, evidence, feedback and workspace workflows | `https://github.com/commentary-dev/commentary-skills/releases/latest/download/commentary-engineering-review-cowork.zip` |
 
 1. Open Copilot Cowork and select **Customize** in the left navigation.
 2. Open the **Plugins** tab, select **Upload plugin**, and choose the downloaded ZIP. Cowork converts the Claude-compatible package, including its skills and Commentary MCP connector.
@@ -45,7 +47,7 @@ npm ci
 npm run verify
 ```
 
-`npm run verify` builds four ZIPs plus `SHA256SUMS.txt` in the ignored `release-assets/` directory and checks that the archives have the expected root layout, match the generated plugin files, and are byte-for-byte reproducible. To rebuild just the release assets after verification, run `npm run release:build` and `npm run release:check`.
+`npm run verify` builds one ZIP per marketplace plugin plus `SHA256SUMS.txt` in the ignored `release-assets/` directory and checks that the archives have the expected root layout, match the generated plugin files, and are byte-for-byte reproducible. To rebuild just the release assets after verification, run `npm run release:build` and `npm run release:check`.
 
 When a GitHub Release is published, `.github/workflows/release.yml` uploads the ZIPs and checksums as release assets. A manual workflow run saves the same files as a temporary Actions artifact for inspection; it does not create or publish a GitHub Release. Release uploads intentionally fail if assets with the same names already exist, so a rerun cannot silently replace a published download.
 

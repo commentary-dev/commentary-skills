@@ -1,6 +1,6 @@
 {
   "name": "commentary-skills",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "repository": "https://github.com/commentary-dev/commentary-skills",
   "license": "MIT",
   "skills": [
@@ -15,7 +15,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "summary": "Create a durable Inbox question when a response must survive the current chat.",
       "slug": "commentary-ask-human",
       "description": "Create and retrieve a durable Commentary Inbox question or choice when its answer must survive chat, reach the credential owner asynchronously, or be resumed later. Use chat for immediate clarification and MCP Elicitation for same-session prompts.",
@@ -36,7 +36,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "summary": "Request a human Decision bound to an exact proposal and consequence.",
       "slug": "commentary-request-approval",
       "description": "Request and validate a human Commentary Inbox approval for one exact immutable proposal, action, consequence, and current approval policy. Use for durable execution gates including team chains; not ordinary questions or agent-written Decisions.",
@@ -99,7 +99,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "summary": "Orchestrate a durable Interaction across polling, Decision, revision, and fulfillment.",
       "slug": "commentary-async-workflow",
       "description": "Resume durable Commentary requests across messages, Decisions, immutable revisions, future guidance retrieval and acknowledgment, external execution handoff, and honest Fulfillment. Use for work spanning sessions; not ordinary chat or ephemeral MCP Elicitation.",
@@ -120,7 +120,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Inspect authorized Inbox attention and route work to canonical Resources.",
       "slug": "commentary-inbox-triage",
       "description": "Inspect and prioritize authorized Commentary Inbox requests and updates using active/history feeds, filters, ranking explanations, and bounded pagination; hand off to canonical workflows. Use for attention triage, not human Decision authoring or source edits.",
@@ -141,8 +141,8 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
-      "summary": "Discover granted workspace Resources and team queues; link and rename authorized reviews.",
+      "version": "0.2.0",
+      "summary": "Discover granted workspace work, conversations, Decision cases, and Knowledge curation.",
       "slug": "commentary-workspace",
       "description": "Discover the credential-granted Commentary workspace, authorized Resource collections and team queue; link Resources or rename owned Draft and Web App Reviews when requested. Not browser workspace switching, member administration, or provider permission management.",
       "interface": {
@@ -162,7 +162,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Design clear notifications, durable questions, choices, and exact approval requests.",
       "slug": "design-effective-interactions",
       "description": "Design clear Commentary Inbox notifications, durable questions, choices, and exact approval requests with concise context, useful labels, proportional consequences, and deliberate full Review handoffs. Use for request quality, not API transport or human Decision authoring.",
@@ -183,7 +183,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Use the Commentary CLI for live collaborative review of local text artifacts.",
       "slug": "commentary-draft-review",
       "description": "Use Commentary draft reviews from an agent via the Commentary CLI for live collaborative review of Markdown, MDX, HTML, and plain text artifacts. Trigger this skill when a user asks to create, draft, edit, revise, share, or review a blog post, spec, proposal, report, documentation page, or other text artifact with Commentary; when they mention Commentary draft reviews, live comments, watch-comment, review it with commentary, or using an agent and human reviewer together; and when the agent needs to set up authentication, create/sync/watch/share a review, read or wait for comments, reply to comments, resolve threads, manage comments by other reviewers, or decide whether to use the CLI or an already-installed Commentary MCP server.",
@@ -204,7 +204,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Set up Commentary Live Preview Reviews and address live web app comments.",
       "slug": "commentary-live-preview-review",
       "description": "Set up and use Commentary Live Preview Reviews for web apps through the Commentary review SDK and MCP. Trigger this skill when a user wants to add @commentary-dev/review-sdk or the Commentary CDN SDK to a React, Next.js, Vite, Vue, Svelte, Angular, Astro, static HTML, or other browser app; launch a localhost or deployed live preview review; listen for Web App Review comments through the Commentary MCP server; address selected-element comments; resolve review threads; handle localhost immediate feedback; or apply deployed-review rules based on review owner, current user, comment author, and agent alias tags.",
@@ -225,7 +225,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Operate rendered GitHub PR reviews with explicit provider and revision boundaries.",
       "slug": "commentary-pr-review",
       "description": "Operate an existing GitHub pull-request or repository-document review through Commentary MCP, with explicit discovery of provider support. Use when an agent must inspect rendered files, list or address review threads, preserve provider permissions, check revision-specific approval gates, or continue PR work without duplicating the workflow through the Commentary CLI.",
@@ -351,7 +351,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Fetch, poll, normalize, and export Commentary Forms results.",
       "slug": "commentary-form-results",
       "description": "Fetch, poll, process, normalize, export, and sync Commentary Forms results. Use when a user asks to list form submissions, read embedded answers, process response-link results, export form results as JSON YAML CSV JSONL or another structured dataset, poll for new submissions, import or inspect canonical git-hosted result files, write final submissions back to GitHub through Commentary, or transform Commentary Forms result payloads for downstream analysis.",
@@ -393,7 +393,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Operate source-backed Commentary Research Studies through MCP and Draft Review.",
       "slug": "commentary-research-workflow",
       "description": "Operate source-backed Commentary Research Studies through MCP and Draft Review. Use for capability discovery, typed workflow proposals, study and session inspection, participant-event observation, step-scoped comments, evidence and result reads, findings proposals, and review handoff while preserving human control over launch, consent, access, destinations, acceptance, and publication.",
@@ -435,7 +435,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Organize Projects and linked Resources.",
       "slug": "commentary-project-management",
       "description": "Organize authorized Projects and original Resource associations without granting source access or changing human governance.",
@@ -561,7 +561,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Revise feedback without carrying acceptance.",
       "slug": "commentary-project-feedback-loop",
       "description": "Answer Review conversations or run a dedicated always-on Review responder. Address exact Commentary feedback and request scoped human responses.",
@@ -686,7 +686,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.2.1",
+      "version": "0.3.0",
       "description": "Design and triage Inbox requests, validate exact approvals, follow human-confirmed Reviews, and discover authorized workspace work.",
       "category": "productivity",
       "tags": [
@@ -718,7 +718,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.4.2",
+      "version": "0.5.0",
       "description": "Operate Commentary review workflows and improve agent-generated plans with evidence-based review practices.",
       "category": "review",
       "tags": [
@@ -731,7 +731,8 @@
         "commentary-draft-review",
         "commentary-live-preview-review",
         "commentary-pr-review",
-        "review-agentic-plans"
+        "review-agentic-plans",
+        "commentary-workspace"
       ],
       "mcpServers": [
         "commentary"
@@ -745,7 +746,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.4.3",
+      "version": "0.4.4",
       "description": "Operate Commentary Forms and design clear, accessible, adaptive form experiences.",
       "category": "forms",
       "tags": [
@@ -774,7 +775,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Operate Commentary Research Studies and design ethical, evidence-centered product research.",
       "category": "research",
       "tags": [
@@ -799,7 +800,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Organize optional Projects, create and operate portable Trackers, and build scoped custom renderers with effective native-first tracking practice.",
       "category": "productivity",
       "tags": [
@@ -829,7 +830,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Publish rendered walkthroughs, review exact source and honest evidence, explain tradeoffs, and recover native feedback with eligible human acceptance.",
       "category": "review",
       "tags": [
@@ -849,7 +850,8 @@
         "build-reviewable-architecture-walkthroughs",
         "commentary-request-approval",
         "commentary-submit-revision",
-        "review-agentic-plans"
+        "review-agentic-plans",
+        "commentary-workspace"
       ],
       "mcpServers": [
         "commentary"

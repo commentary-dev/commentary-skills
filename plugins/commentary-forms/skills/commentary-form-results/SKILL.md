@@ -82,3 +82,7 @@ Writeback requires `commentary.forms.writeback`, the Forms GitHub writeback feat
 - Preserve source context and submission ids during transformation.
 - Never fabricate result access by adding permission markers to `sourceContext`.
 - Prefer deterministic exports and stable column ordering.
+
+## Cite results in a Decision
+
+When permitted Form results inform a workspace Decision, cite the exact Form and result revision with the relevant aggregate and limitations. Preserve respondent privacy and use the originating Decision case for the governed choice.

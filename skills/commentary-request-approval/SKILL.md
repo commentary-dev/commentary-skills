@@ -38,3 +38,7 @@ Fulfillment uses the exact Decision/revision/action/fingerprint tuple and append
 ## Optional Project association
 
 When Project association is requested, use `commentary-project-management` if installed; discover the destination Project and original Resource independently and link only through an advertised authorized operation. For requested package or Review guide revisions, use `commentary-project-feedback-loop` if installed; preserve exact targets and keep human acceptance separate. Without those skills, inspect available operation schemas or return the prepared artifact and missing capability. A Project is optional, and linking never grants source access.
+
+## Workspace Decision follow-through
+
+For an existing workspace Decision, use `commentary-workspace` to read the current case and wait for the committed outcome on the exact proposal revision. Require the committed outcome and the released work relationship before following through. Use the case report for its released work. Keep this skill’s Interaction receipt workflow for approvals attached to an Inbox Interaction.

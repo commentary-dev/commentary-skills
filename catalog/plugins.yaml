@@ -2,7 +2,7 @@ plugins:
   - name: commentary-inbox
     displayName: Commentary Inbox
     targets: [claude-code, copilot, codex]
-    version: 0.2.1
+    version: 0.3.0
     description: Design and triage Inbox requests, validate exact approvals, follow human-confirmed Reviews, and discover authorized workspace work.
     category: productivity
     tags: [commentary, inbox, workspace, approval, human-in-the-loop]
@@ -11,16 +11,16 @@ plugins:
   - name: commentary-review
     displayName: Commentary Review
     targets: [claude-code, copilot, codex]
-    version: 0.4.2
+    version: 0.5.0
     description: Operate Commentary review workflows and improve agent-generated plans with evidence-based review practices.
     category: review
     tags: [commentary, review, markdown, web]
-    skills: [commentary-draft-review, commentary-live-preview-review, commentary-pr-review, review-agentic-plans]
+    skills: [commentary-draft-review, commentary-live-preview-review, commentary-pr-review, review-agentic-plans, commentary-workspace]
     mcpServers: [commentary]
   - name: commentary-forms
     displayName: Commentary Forms
     targets: [claude-code, copilot, codex]
-    version: 0.4.3
+    version: 0.4.4
     description: Operate Commentary Forms and design clear, accessible, adaptive form experiences.
     category: forms
     tags: [commentary, forms, data, visualization]
@@ -29,7 +29,7 @@ plugins:
   - name: commentary-research
     displayName: Commentary Research
     targets: [claude-code, copilot, codex]
-    version: 0.1.2
+    version: 0.1.3
     description: Operate Commentary Research Studies and design ethical, evidence-centered product research.
     category: research
     tags: [commentary, research, usability, evidence]
@@ -38,7 +38,7 @@ plugins:
   - name: commentary-projects
     displayName: Commentary Projects
     targets: [claude-code, copilot, codex]
-    version: 0.1.0
+    version: 0.2.0
     description: Organize optional Projects, create and operate portable Trackers, and build scoped custom renderers with effective native-first tracking practice.
     category: productivity
     tags: [commentary, projects, trackers, renderers, collaboration]
@@ -47,9 +47,9 @@ plugins:
   - name: commentary-engineering-review
     displayName: Commentary Engineering Review
     targets: [claude-code, copilot, codex]
-    version: 0.1.0
+    version: 0.2.0
     description: Publish rendered walkthroughs, review exact source and honest evidence, explain tradeoffs, and recover native feedback with eligible human acceptance.
     category: review
     tags: [commentary, projects, engineering, evidence, human-in-the-loop]
-    skills: [commentary-independent-assessment, commentary-review-package-creation, commentary-engineering-project-review, commentary-project-feedback-loop, design-effective-project-reviews, explain-and-defend-an-implementation, build-reviewable-architecture-walkthroughs, commentary-request-approval, commentary-submit-revision, review-agentic-plans]
+    skills: [commentary-independent-assessment, commentary-review-package-creation, commentary-engineering-project-review, commentary-project-feedback-loop, design-effective-project-reviews, explain-and-defend-an-implementation, build-reviewable-architecture-walkthroughs, commentary-request-approval, commentary-submit-revision, review-agentic-plans, commentary-workspace]
     mcpServers: [commentary]

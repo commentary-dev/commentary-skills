@@ -43,3 +43,7 @@ Refetch after waiting and check the receipt's revision and server-assigned actio
 An ordinary Reply or a clarifying question leaves the requested response open. A reply to an explicitly requested feedback action completes that action. A new proposal version needs a new response. If an unchanged answer is still pending and the sender is authorized, refetch the current revision and ETag before `interaction remind`. Respect the existing post, snooze and dismissal. Read typed feedback before deciding whether an immutable revision is needed; use `commentary-submit-revision` for a proposal change. Rejection stops that proposal. Timeout returns the durable handle without inferring an answer or canceling the request.
 
 Future guidance is separate from the current answer. Creating-agent-only acknowledgment proves receipt, not learning or application. Later external execution needs established exact-action authorization and current approval evidence where approval is required. Fulfillment remains self-reported and unverified.
+
+## Choose a workspace Decision when needed
+
+Use a workspace Decision case when the question must compare alternatives, resolve conflicting guidance, gather multiple participants, or govern blocking work. Use `commentary-workspace` to discover an existing case and preserve its proposal revision. A one-off durable answer continues to use an Inbox Interaction.

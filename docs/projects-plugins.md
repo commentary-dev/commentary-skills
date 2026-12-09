@@ -1,6 +1,6 @@
 # Projects and engineering review plugins
 
-The canonical family contains seven technical skills and four practice skills, all version 0.1.0. Repository catalog version is 0.7.0. commentary-projects and commentary-engineering-review are version 0.1.0; existing Review, Inbox, Forms and Research plugins stay discoverable and compatible.
+The Projects and Engineering Review bundles combine technical and practice skills for project tracking and exact Review work. Both include the shared Workspace skill for conversations, Decision cases, and Knowledge curation. See the marketplace catalog for current versions.
 
 Use the existing installation methods in [the README](../README.md) with the new plugin names. Codex, Copilot and Claude Code marketplace wrappers are generated from catalog/plugins.yaml. OpenClaw uses canonical skill folder installation; other SKILL.md consumers are best-effort folder consumers, with no claim of native plugin support. Copy the complete folder including agents and references. Cowork ZIPs and SHA256SUMS come only from release:build/release:check.
 

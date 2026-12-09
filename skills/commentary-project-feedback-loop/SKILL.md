@@ -16,3 +16,7 @@ For requested content changes, inspect current collaboration settings and the ex
 Refetch current versions before each mutation. Changed package/source/evidence/requirement targets make prior acceptance historical or stale. Request a new eligible human Decision; never impersonate a reviewer, approve your own work, import a receipt or infer consent from conversation, timeout or agent Fulfillment. Fulfillment reports remain self-reported; existing submit-revision/request-approval/async skills retain their authority.
 
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated feedback workflow and its limits.
+
+## Review-originated Decision or Knowledge work
+
+Use `commentary-workspace` to read the exact Decision or Knowledge invitation behind a Review handoff. Reply in the original thread with authorized evidence, or return a structured draft when requested. Follow a committed case outcome through attributed work and separate verification. The dedicated Review responder operates on assigned Review jobs.
