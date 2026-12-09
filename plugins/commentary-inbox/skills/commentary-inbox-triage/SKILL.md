@@ -29,3 +29,7 @@ Summarize requested response, sender/reason, consequence, due context, and next 
 Active includes accessible requests, updates, and waiting items. History includes completed and recipient-dismissed items. Dismissal/restore, snooze, pin, and read state are recipient presentation controls, not rejection or cancellation. These discovery reads do not mark items read, dismiss them, or write human Decisions. Do not substitute a browser mutation for an unavailable agent operation.
 
 Read [references/attention-proposals.md](references/attention-proposals.md) only for saved views, typed policy proposals/simulation, trust insights, or notification history.
+
+## Decision and Knowledge handoffs
+
+Follow a Decision item back to its original case and current proposal. Follow a Knowledge item to its suggestion or exact artifact. Route a conversation invitation to its original host and thread. Read the triggering message before drafting a reply. Use `commentary-workspace` for the cross-host workflow and the existing Interaction tools for direct Inbox requests.

@@ -296,3 +296,7 @@ When Project association is requested, use `commentary-project-management` if in
 ## Polls and Consensus on any review
 
 Read [the collaboration workflow](references/review-collaboration.md) before using polls, decisions, blockers or review readiness. These are optional review features, not content-source types. New reviews default both off; never reset an existing review's settings when opening it.
+
+## Carry preview evidence into workspace work
+
+Use `commentary-workspace` to link a governing Decision or Knowledge suggestion from an authorized preview review. Preserve the exact reviewed version and cited thread or element evidence. Keep live-preview feedback in the original review so the reporter can follow it.

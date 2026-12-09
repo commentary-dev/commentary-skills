@@ -1,7 +1,7 @@
 {
   "name": "commentary-engineering-review",
   "description": "Publish rendered walkthroughs, review exact source and honest evidence, explain tradeoffs, and recover native feedback with eligible human acceptance.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Commentary"
   },
@@ -39,7 +39,7 @@
     "privacyPolicyURL": "https://commentary.dev/legal/privacy",
     "termsOfServiceURL": "https://commentary.dev/legal/terms",
     "defaultPrompt": [
-      "Choose the installed skill that matches my requested outcome from commentary-independent-assessment, commentary-review-package-creation, commentary-engineering-project-review, commentary-project-feedback-loop, design-effective-project-reviews, explain-and-defend-an-implementation, build-reviewable-architecture-walkthroughs, commentary-request-approval, commentary-submit-revision, review-agentic-plans. Preserve the requested scope; a Project or publication is optional."
+      "Choose the installed skill that matches my requested outcome from commentary-independent-assessment, commentary-review-package-creation, commentary-engineering-project-review, commentary-project-feedback-loop, design-effective-project-reviews, explain-and-defend-an-implementation, build-reviewable-architecture-walkthroughs, commentary-request-approval, commentary-submit-revision, review-agentic-plans, commentary-workspace. Preserve the requested scope; a Project or publication is optional."
     ],
     "brandColor": "#2563EB"
   }

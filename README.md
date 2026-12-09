@@ -105,6 +105,15 @@ codex plugin add commentary-research@commentary-skills
 - `commentary-forms`: technical Form creation, rendering, and results plus form-design and visualization practice.
 - `commentary-research`: technical Research Study operations plus evidence-centered product-research practice.
 
+## Shared workspace workflows
+
+Inbox, Review, Projects, and Engineering Review include
+[`commentary-workspace`](skills/commentary-workspace/SKILL.md). Its shared guide
+covers conversation invitations and replies, Decision cases, and Knowledge
+curation on a server advertising those capabilities. Forms and Research can
+link exact authorized results into those workflows. The current marketplace
+catalog lists all six bundles and their shared skills.
+
 ## Repository Layout
 
 ```text

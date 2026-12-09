@@ -28,3 +28,7 @@ Read [references/async-delivery.md](references/async-delivery.md) only for webho
 ## Optional Project association
 
 When Project association is requested, use `commentary-project-management` if installed; discover the destination Project and original Resource independently and link only through an advertised authorized operation. For requested package or Review guide revisions, use `commentary-project-feedback-loop` if installed; preserve exact targets and keep human acceptance separate. Without those skills, inspect available operation schemas or return the prepared artifact and missing capability. A Project is optional, and linking never grants source access.
+
+## Resume workspace conversations
+
+For a Review, Knowledge or Decision conversation, use `commentary-workspace` to find the original invitation, read the exact trigger and send an idempotent same-thread reply. Return requested work as a structured draft tied to its exact target. Wait for an authorized person to submit the draft through the native workflow. Save the invitation cursor after processing the page. Use the case outcome to resume Decision-dependent work and keep Knowledge publication pending until independently confirmed.
