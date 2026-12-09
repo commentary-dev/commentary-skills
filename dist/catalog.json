@@ -1,6 +1,6 @@
 {
   "name": "commentary-skills",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "repository": "https://github.com/commentary-dev/commentary-skills",
   "license": "MIT",
   "skills": [
@@ -141,7 +141,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "summary": "Discover granted workspace work, conversations, Decision cases, and Knowledge curation.",
       "slug": "commentary-workspace",
       "description": "Discover the credential-granted Commentary workspace, authorized Resource collections and team queue; link Resources or rename owned Draft and Web App Reviews when requested. Not browser workspace switching, member administration, or provider permission management.",
@@ -686,7 +686,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Design and triage Inbox requests, validate exact approvals, follow human-confirmed Reviews, and discover authorized workspace work.",
       "category": "productivity",
       "tags": [
@@ -718,7 +718,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.5.0",
+      "version": "0.5.1",
       "description": "Operate Commentary review workflows and improve agent-generated plans with evidence-based review practices.",
       "category": "review",
       "tags": [
@@ -800,7 +800,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "Organize optional Projects, create and operate portable Trackers, and build scoped custom renderers with effective native-first tracking practice.",
       "category": "productivity",
       "tags": [
@@ -830,7 +830,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "Publish rendered walkthroughs, review exact source and honest evidence, explain tradeoffs, and recover native feedback with eligible human acceptance.",
       "category": "review",
       "tags": [

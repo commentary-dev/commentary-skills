@@ -52,7 +52,7 @@ skills:
     category: inbox-technical
     source: skills/commentary-workspace
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.2.0
+    version: 0.2.1
     summary: Discover granted workspace work, conversations, Decision cases, and Knowledge curation.
     slug: commentary-workspace
   - name: design-effective-interactions
