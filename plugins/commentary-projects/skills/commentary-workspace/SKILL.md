@@ -9,6 +9,9 @@ Workspace is the selected personal/team workbench, separate from account Inbox. 
 
 ## Discover authorized work
 
+If this is a shared connection, run `commentary --profile team agents list`
+and include `--agent <id>` when running commands for the selected task.
+
 ```bash
 commentary --profile team --json workspace list
 commentary --profile team --workspace ws_123 --json workspace get
@@ -18,6 +21,11 @@ commentary --profile team --workspace ws_123 --json workspace queue list --assig
 ```
 
 The list exposes the granted workspace, not every browser-accessible workspace. `--workspace` must match the grant and does not change browser selection. Another workspace requires an appropriately granted credential/profile; a missing named profile must not fall back to default credentials.
+
+Create a specialist only when requested and when the owner has granted the
+current agent delegation. Use MCP `commentary_agents` action `create`
+or CLI `agents create`, a subset of permitted scopes, and a stable retry
+key. Use the returned ID for the specialist’s subsequent work.
 
 Collections cover Reviews, Forms, Research, Knowledge (the existing Brain API identity), and Sources with section-specific filters/sorts and 25-item pages. Projects and Trackers have dedicated discovery operations; do not invent a collection section or rename an API enum from its UI label. Pass opaque cursors unchanged under the same query and bound pages. Team queues require a team workspace and support `any`, `me`, or `unassigned` reads; reading cannot claim, assign, or delegate.
 

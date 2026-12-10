@@ -9,7 +9,7 @@ Keep one stable handle and distinguish the requested human response, whole appro
 
 ## Continue a durable request
 
-1. Discover or resume existing authorized work before creating another request. Retain content-free handles, correlation, receipt/cursor, and operation identities in host-appropriate session state; never put secrets or copied customer context in repository memory.
+1. Discover or resume existing authorized work before creating another request. Keep the original acting agent ID on shared connections. Retain content-free handles, correlation, receipt/cursor, and operation identities in host-appropriate session state. Keep secrets and copied customer context out of repository memory.
 2. Refetch full context. When available, use `commentary-ask-human` for answers/choices, `commentary-request-approval` for execution gates, `commentary-submit-revision` for proposal changes, and `commentary-escalate-review` for human-confirmed deeper Review. These boundaries still apply without companion skills installed.
 3. Inspect messages and typed feedback as well as Decisions. Reply concerns this instance; requested actions capture exact Decisions; guidance concerns future work. Workspace conversation access does not grant creator authority to revise, read Decision receipts, acknowledge guidance, or report Fulfillment.
 4. Append an authorized agent reply through advertised MCP `interaction` action `message` using the current revision, integer `expectedVersion` and idempotency key, or CLI/HTTP messages with the exact ETag. It can resume human attention without changing the proposal. Do not edit human messages or duplicate the write across transports. Use immutable revisions for proposal changes.

@@ -97,5 +97,5 @@ Generated sections belong to that submission instance. Use only the bounded answ
 - Do not invent source permissions in `sourceContext`; Commentary derives trusted result access server-side.
 - Keep forms source-authored: git files, Markdown/HTML embeds, draft review files, response links, or custom renderer submissions.
 - Keep generated YAML deterministic and stable so diffs are reviewable.
-- Pass a stable `agentAlias` on state-changing MCP actions.
+- Pass the selected `actingAgentId` on a shared MCP connection. On an unregistered connection, use a stable `agentAlias` on authored writes.
 - `forms.adaptive_agent` is Pro; do not represent it as part of basic Forms.
