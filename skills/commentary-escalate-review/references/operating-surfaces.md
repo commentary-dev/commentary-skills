@@ -10,6 +10,14 @@ Read the configured server's `/openapi.json` and OAuth metadata, or MCP discover
 
 ## Identity and scopes
 
+On a shared connection, discover permitted agents with MCP `commentary_agents`
+action `list`, CLI `commentary agents list`, or HTTP `GET /api/v1/agents`.
+Keep the chosen ID with the task and send it as MCP `actingAgentId`, CLI
+`--agent`, or HTTP `X-Commentary-Agent-Id` on every call, including retries.
+Use a separate restricted credential when tasks need identity isolation. A
+shared credential can select any authorized agent. If access changes, report
+the missing permission or unavailable identity before proceeding.
+
 Use configured credentials. CLI `whoami --json` checks authentication; OAuth `login --no-open` supports setup. Request only task-required advertised `login --scope` values; explicit scopes replace defaults. Never solicit tokens in chat or put them in content, repository files, or logs.
 
 | Operation | Scope |

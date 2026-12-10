@@ -1,7 +1,7 @@
 {
   "name": "commentary-projects",
   "description": "Organize optional Projects, create and operate portable Trackers, and build scoped custom renderers with effective native-first tracking practice.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": {
     "name": "Commentary"
   },

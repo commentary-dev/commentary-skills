@@ -16,7 +16,7 @@ Use discovered Commentary MCP tools for supported provider-backed PR and reposit
 5. Resolve only threads the current actor is allowed to resolve. Do not erase another reviewer's open concern merely because a change was attempted.
 6. Read `review_gate_status` for the exact revision before implementation handoff, provider submission, or another downstream action. An agent can read a gate but cannot approve or override it.
 
-Always pass a stable `agentAlias` on state-changing MCP actions. Provider permissions remain authoritative, and app-native Commentary threads remain the durable review record.
+Use the task’s `actingAgentId` for MCP calls on a shared connection. For an unregistered connection, use a stable `agentAlias` on authored writes. Provider permissions remain authoritative, and app-native Commentary threads remain the durable review record.
 
 Read [references/operating-surfaces.md](references/operating-surfaces.md) when choosing between CLI and MCP or combining them in one user workflow.
 

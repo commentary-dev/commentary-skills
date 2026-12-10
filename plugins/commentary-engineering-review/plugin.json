@@ -1,7 +1,7 @@
 {
   "name": "commentary-engineering-review",
   "description": "Publish rendered walkthroughs, review exact source and honest evidence, explain tradeoffs, and recover native feedback with eligible human acceptance.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": {
     "name": "Commentary"
   },

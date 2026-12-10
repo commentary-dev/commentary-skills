@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Commentary agent skills and platform plugins.",
-    "version": "0.8.1"
+    "version": "0.8.2"
   },
   "plugins": [
     {
       "name": "commentary-inbox",
       "source": "./plugins/commentary-inbox",
       "description": "Design and triage Inbox requests, validate exact approvals, follow human-confirmed Reviews, and discover authorized workspace work.",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "category": "productivity",
       "tags": [
         "commentary",
@@ -32,7 +32,7 @@
       "name": "commentary-review",
       "source": "./plugins/commentary-review",
       "description": "Operate Commentary review workflows and improve agent-generated plans with evidence-based review practices.",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "category": "review",
       "tags": [
         "commentary",
@@ -51,7 +51,7 @@
       "name": "commentary-forms",
       "source": "./plugins/commentary-forms",
       "description": "Operate Commentary Forms and design clear, accessible, adaptive form experiences.",
-      "version": "0.4.4",
+      "version": "0.4.5",
       "category": "forms",
       "tags": [
         "commentary",
@@ -89,7 +89,7 @@
       "name": "commentary-projects",
       "source": "./plugins/commentary-projects",
       "description": "Organize optional Projects, create and operate portable Trackers, and build scoped custom renderers with effective native-first tracking practice.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "productivity",
       "tags": [
         "commentary",
@@ -109,7 +109,7 @@
       "name": "commentary-engineering-review",
       "source": "./plugins/commentary-engineering-review",
       "description": "Publish rendered walkthroughs, review exact source and honest evidence, explain tradeoffs, and recover native feedback with eligible human acceptance.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "review",
       "tags": [
         "commentary",
