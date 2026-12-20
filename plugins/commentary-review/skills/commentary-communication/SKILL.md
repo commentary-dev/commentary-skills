@@ -29,6 +29,8 @@ commentary --agent AGENT_ID messages status --json
 
 If the harness supports asynchronous process completion, run watch in a background task while performing independent work. It returns the first matching batch or a bounded timeout. With MCP, call `commentary_messages` action `wait` with at most 10000 ms and an appropriate scope. A clarification can arrive before a final human Decision. Read it, respond, and resume waiting if the outcome is still required.
 
+For a guided pass, use `decision pass get PASS_ID --compact` to inspect the exact current revision, signal, and waiting state after a communication delivery. Create or update an authorized pass with `decision pass create --file pass.json --idempotency-key KEY` or `decision pass update PASS_ID --expected-version VERSION --file pass.json --idempotency-key KEY`. The payload contains ordered steps, optional Markdown `introduction`, and a `note` per step. An update requires a reason. The MCP equivalent is `commentary_decision_passes`. A changed pass revision requires the human reviewer to refresh the exact step before responding.
+
 When publishing revisions, completing significant work, or returning to a task, check pending messages again. Do not repeatedly download full Decisions or every discussion thread just to discover new events.
 
 ## Recovery and diagnostics
