@@ -1,7 +1,7 @@
 {
   "name": "commentary-inbox",
   "description": "Design and triage Inbox requests, validate exact approvals, follow human-confirmed Reviews, and discover authorized workspace work.",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "author": {
     "name": "Commentary"
   },
@@ -39,7 +39,7 @@
     "privacyPolicyURL": "https://commentary.dev/legal/privacy",
     "termsOfServiceURL": "https://commentary.dev/legal/terms",
     "defaultPrompt": [
-      "Choose the installed skill that matches my requested outcome from commentary-ask-human, commentary-request-approval, commentary-submit-revision, commentary-escalate-review, commentary-async-workflow, commentary-inbox-triage, commentary-workspace, design-effective-interactions. Preserve the requested scope; a Project or publication is optional."
+      "Choose the installed skill that matches my requested outcome from commentary-ask-human, commentary-request-approval, commentary-submit-revision, commentary-escalate-review, commentary-async-workflow, commentary-inbox-triage, commentary-workspace, design-effective-interactions, commentary-communication. Preserve the requested scope; a Project or publication is optional."
     ],
     "brandColor": "#2563EB"
   }

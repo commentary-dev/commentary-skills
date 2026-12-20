@@ -16,3 +16,7 @@ Read [references/operating-contracts.md](references/operating-contracts.md) befo
 ## Discover Decisions and Knowledge work
 
 Read the Project-filtered Decision and Knowledge views using `commentary-workspace`. A Decision case carries the exact authorizing outcome. Use a Tracker record to coordinate the work that the outcome releases. Follow Knowledge changes through their canonical suggestion and source confirmation. Verify access to the Project and each linked item independently.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

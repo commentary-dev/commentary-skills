@@ -16,3 +16,7 @@ Define acceptance requirements and actor-attributed claims. Attach inert reports
 Read [guide review](references/guide-review.md) for authored guides, Conversations, collaboration gates and acceptance scope.
 
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated evidence workflow and its limits.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

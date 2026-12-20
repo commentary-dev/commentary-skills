@@ -32,3 +32,7 @@ When Project association is requested, use `commentary-project-management` if in
 ## Resume workspace conversations
 
 For a Review, Knowledge or Decision conversation, use `commentary-workspace` to find the original invitation, read the exact trigger and send an idempotent same-thread reply. Return requested work as a structured draft tied to its exact target. Wait for an authorized person to submit the draft through the native workflow. Save the invitation cursor after processing the page. Use the case outcome to resume Decision-dependent work and keep Knowledge publication pending until independently confirmed.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

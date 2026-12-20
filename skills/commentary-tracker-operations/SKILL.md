@@ -14,3 +14,7 @@ For Git mode stage versioned proposals, preview current source and reconcile con
 When tracking review readiness, read the authorized review-progress projection and exact record-to-review relation before changing status. Use advertised `configureTrackerReviewRelation` operations only for requested bindings, with the current relation/record preconditions and exact acceptance target. Reconciliation can return applied, suggestion, conflict or unchanged; inspect each result. Never infer human acceptance or passing verification from execution status, or infer whole-Project completion from a bounded page.
 
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated tracker-edit workflow and its limits.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

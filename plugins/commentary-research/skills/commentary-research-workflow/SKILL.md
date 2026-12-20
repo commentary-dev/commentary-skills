@@ -41,3 +41,7 @@ When Project association is requested, use `commentary-project-management` if in
 ## Cite findings in a Decision or Knowledge suggestion
 
 When authorized findings inform a workspace Decision or propose a Knowledge correction, link the exact study revision and the permitted finding or aggregate. Retain relevant limitations and publication permissions when linking back from the receiving workflow.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commentary Communication"
+  short_description: "Receive and follow human and agent messages"
+  default_prompt: "Use $commentary-communication to check for relevant pending messages and follow the exact native conversation."

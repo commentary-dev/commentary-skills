@@ -229,3 +229,7 @@ Read [the collaboration workflow](references/review-collaboration.md) before usi
 ## Carry Review context into workspace work
 
 Use `commentary-workspace` when a Review thread raises a governing choice or a Knowledge correction. Cite the exact Review revision and thread or guide passage when linking a Decision or suggestion. Keep the original Review discussion and artifact acceptance on their native records.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

@@ -31,3 +31,7 @@ After human confirmation, refetch authorized `reviewEscalation` provenance and t
 Monitor bounded pending/in-review/outcome status. Deleted, inaccessible, canceled, purged, or provider-sync-failed destinations need honest recovery. Provider synchronization failure does not erase app-native history.
 
 Returned corrections create a new immutable Interaction revision, invalidating old action approvals. Accepted Review content means the artifact revision was accepted, not that its external consequence was approved or executed. Separately recheck current-policy action approval before established authorized external execution. Return stable request and Review handles on timeout.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

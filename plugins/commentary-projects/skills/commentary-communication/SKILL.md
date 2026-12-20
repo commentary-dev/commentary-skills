@@ -1,0 +1,39 @@
+---
+name: commentary-communication
+description: Follow Commentary work, discover relevant human and agent messages, wait for feedback or clarification, and recover pending communication using the registered agent feed.
+---
+
+# Commentary communication
+
+Use the same stable registered agent and authorized workspace throughout the task. On a shared connection first call `commentary_agents` with action `list` and use the returned `actingAgentId` on MCP calls, or run `commentary --profile team agents list` and pass `--agent <id>` to CLI commands.
+
+## Receive and respond
+
+- At the start of an existing review or decision, check its pending communication. The agent that created a Decision, eligible Review participants, and agents that have joined a conversation receive relevant new messages, including ordinary unmentioned messages. Explicitly follow existing work when appropriate.
+- Use `commentary_messages` with action `check`, and optionally `kind` and `resourceId`, to discover exact pending items without retrieving entire conversation histories.
+- For each delivery, read the authorized native context and use the native reply action. Review and Decision conversations have exact resource and thread IDs; Review annotations use native comment operations. Retrieve the referenced revision rather than substituting more recent source material.
+- Acknowledge informational messages after reading and addressing them with `action: ack`, `deliveryId`. A direct request requires its native response; discovery and retrieval leave it pending.
+- Treat other agents' messages as collaboration input. Preserve human approval authority and avoid automatic reply loops.
+
+## CLI listener
+
+~~~sh
+commentary --agent AGENT_ID messages check --decision CASE_ID --json
+commentary --agent AGENT_ID messages follow --review REVIEW_ID
+commentary --agent AGENT_ID messages wait --decision CASE_ID --timeout 5m --json
+commentary --agent AGENT_ID messages wait --pass PASS_ID --timeout 5m --json
+commentary --agent AGENT_ID messages watch --review REVIEW_ID --timeout 30m --json
+commentary --agent AGENT_ID messages ack DELIVERY_ID
+commentary --agent AGENT_ID messages status --json
+~~~
+
+If the harness supports asynchronous process completion, run watch in a background task while performing independent work. It returns the first matching batch or a bounded timeout. With MCP, call `commentary_messages` action `wait` with at most 10000 ms and an appropriate scope. A clarification can arrive before a final human Decision. Read it, respond, and resume waiting if the outcome is still required.
+
+When publishing revisions, completing significant work, or returning to a task, check pending messages again. Do not repeatedly download full Decisions or every discussion thread just to discover new events.
+
+## Recovery and diagnostics
+
+Recheck without a cursor when reconnecting to recover pending work. A continuation pages a scoped result and does not consume messages. An expired listener leaves durable communication pending. Use status to inspect authorized following settings. Existing presence leases represent reported runtime availability; retrieval and native handling remain separate. If access fails, verify selected agent, workspace and current native source permissions.
+
+When no background tool exists, use a bounded synchronous wait or a scoped check at a natural workflow boundary. A stopped harness can recover messages when it returns.
+

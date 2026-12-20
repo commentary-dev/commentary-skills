@@ -42,3 +42,7 @@ When Project association is requested, use `commentary-project-management` if in
 ## Workspace Decision follow-through
 
 For an existing workspace Decision, use `commentary-workspace` to read the current case and wait for the committed outcome on the exact proposal revision. Require the committed outcome and the released work relationship before following through. Use the case report for its released work. Keep this skill’s Interaction receipt workflow for approvals attached to an Inbox Interaction.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

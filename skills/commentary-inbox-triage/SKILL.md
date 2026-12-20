@@ -33,3 +33,7 @@ Read [references/attention-proposals.md](references/attention-proposals.md) only
 ## Decision and Knowledge handoffs
 
 Follow a Decision item back to its original case and current proposal. Follow a Knowledge item to its suggestion or exact artifact. Route a conversation invitation to its original host and thread. Read the triggering message before drafting a reply. Use `commentary-workspace` for the cross-host workflow and the existing Interaction tools for direct Inbox requests.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

@@ -39,3 +39,7 @@ Keep brief items independently actionable. Digests link original requests rather
 ## When to use a Decision case
 
 Choose a shared Decision case for a choice with substantial alternatives, multiple roles, a policy or released work. Preserve a short question, distinct alternatives, exact evidence, who can authorize and what the outcome releases. Use conversation for clarification or a draft. Put the human authorization step on the current proposal.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

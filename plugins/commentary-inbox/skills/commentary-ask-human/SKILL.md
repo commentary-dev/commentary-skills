@@ -47,3 +47,7 @@ Future guidance is separate from the current answer. Creating-agent-only acknowl
 ## Choose a workspace Decision when needed
 
 Use a workspace Decision case when the question must compare alternatives, resolve conflicting guidance, gather multiple participants, or govern blocking work. Use `commentary-workspace` to discover an existing case and preserve its proposal revision. A one-off durable answer continues to use an Inbox Interaction.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

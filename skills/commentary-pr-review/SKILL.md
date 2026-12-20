@@ -31,3 +31,7 @@ Read [the collaboration workflow](references/review-collaboration.md) before usi
 ## Carry source evidence into workspace work
 
 Use `commentary-workspace` when PR feedback requires a governing choice or correction to shared guidance. Cite the exact Review and provider revision with the authorized source anchor. Follow the linked Decision or Knowledge suggestion back to the PR Review and record artifact feedback in the native Review.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

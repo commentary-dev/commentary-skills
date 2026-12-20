@@ -14,3 +14,7 @@ MCP-only operation uses bounded literal manifest/assets via discovered prepare/c
 Read [references/operating-contracts.md](references/operating-contracts.md) before transport selection or recovery. Use [references/worked-example.md](references/worked-example.md) for the validated package workflow and its limits.
 
 To use a package in a guided Review, first verify the published exact package revision and digest. Use that revision as a Review target and write the navigation and narrative in the Review’s authored Markdown guide. Publishing a package alone does not create a Review.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

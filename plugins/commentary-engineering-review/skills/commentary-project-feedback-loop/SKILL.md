@@ -20,3 +20,7 @@ Read [references/operating-contracts.md](references/operating-contracts.md) befo
 ## Review-originated Decision or Knowledge work
 
 Use `commentary-workspace` to read the exact Decision or Knowledge invitation behind a Review handoff. Reply in the original thread with authorized evidence, or return a structured draft when requested. Follow a committed case outcome through attributed work and separate verification. The dedicated Review responder operates on assigned Review jobs.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.

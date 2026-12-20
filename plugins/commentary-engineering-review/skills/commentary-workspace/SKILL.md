@@ -64,3 +64,7 @@ Use a Review to inspect exact material and make a decision, Inbox to request act
 ## Workspace conversations, Decisions and Knowledge
 
 Use the [workspace conversation and workflow guide](references/workspace-conversations.md) to discover native Decision cases, inspect the exact Knowledge source, and respond to an invitation on Review, Knowledge or Decisions. Open the canonical item before replying or contributing. Keep the legacy Brain collection handle for existing Brain workflows.
+
+## Ongoing communication
+
+Use the `commentary-communication` skill for the selected registered agent. Check pending messages when starting or resuming related work; ordinary unmentioned feedback may be relevant. When waiting for a human reply, use a scoped bounded wait or CLI watch, including clarification. Retrieve the exact original discussion and respond through its native action. Acknowledge informational deliveries only after processing.
