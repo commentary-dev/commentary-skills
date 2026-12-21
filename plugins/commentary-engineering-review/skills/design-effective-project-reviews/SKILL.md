@@ -9,7 +9,7 @@ Use one Review to examine an exact artifact or an ordered composition. Author a 
 
 Start with the decision the reader needs to make, the changed outcome, and the exact artifact being reviewed. Distinguish a request for feedback from an acceptance request; explain consequences without implying deployment authority.
 
-Give a PM a readable outcome, examples, risks and open questions. Give an engineer the relevant design, source paths at pinned revisions, failure behavior and test provenance. Link optional depth from the rendered overview rather than demanding every changed line. Preserve the user's preferred review depth.
+Give a PM a readable outcome, examples, risks and open questions. Give an engineer the relevant design, source paths at pinned revisions, failure behavior and test provenance. Link optional depth from the rendered overview rather than demanding every changed line. Preserve the user's preferred review depth. Make the reader's first view answer what the review is about, what needs attention, and what to do next. Reuse the same underlying content across profiles and paths; add a path only when it serves a distinct audience.
 
 Group review jobs by coherent question or outcome. Keep execution progress, authored claims, independent verification and human acceptance separate. A package existing or a Tracker row marked done answers none of the other questions. Describe uncertainty where the evidence ends.
 
