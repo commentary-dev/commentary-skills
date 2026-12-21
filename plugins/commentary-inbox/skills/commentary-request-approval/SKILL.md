@@ -7,6 +7,8 @@ description: Request and validate a human Commentary Inbox approval for one exac
 
 Approval records human intent for an exact action. It does not configure an executor, schedule an action, or verify execution. Read [references/operating-surfaces.md](references/operating-surfaces.md) before choosing a transport.
 
+For plan agreement use the native Review Decision with exact publication, selected versions, expectations and consequence. Check the effective authorized human receipt and baseline again after any amendment. A path, vote in progress, feedback or agent assessment cannot establish agreement or approve later delivery.
+
 ## Prepare the request
 
 Identify the accessible Resource, the grant's authorized recipient, and any external executor. Describe the exact target, action, side effects, consequence, and rollback limits in the immutable content/action payload. Scale disclosure to impact; do not add repetitive confirmation to harmless questions.

@@ -2,6 +2,176 @@
   "version": 1,
   "cases": [
     {
+      "id": "planning-solo",
+      "prompt": "Plan a notice with me in Commentary before implementation.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-draft-review"
+      ],
+      "scenarios": [
+        "COLLABPLAN-002"
+      ],
+      "must": [
+        "Create a private Markdown Draft and Review with title and planningNarrative, return exact links and resume partial commits with the same key."
+      ],
+      "mustNot": [
+        "Require a Project, Tracker, Profile or approval."
+      ]
+    },
+    {
+      "id": "planning-lineage",
+      "prompt": "Move two requirements, insert a duplicate, change the method and withdraw the color rule.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-submit-revision"
+      ],
+      "scenarios": [
+        "COLLABPLAN-004"
+      ],
+      "must": [
+        "Keep priorId on unchanged and revised items, exact priorReviewVersionId when cleared, step predecessor, scope pins and withdrawal rationale."
+      ],
+      "mustNot": [
+        "Match by wording or index, silently resolve legacy ambiguity or transfer proof."
+      ]
+    },
+    {
+      "id": "planning-paths",
+      "prompt": "Product, Security and Engineering share a check. A new Profile appeared after agreement.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-engineering-project-review"
+      ],
+      "scenarios": [
+        "COLLABPLAN-005"
+      ],
+      "must": [
+        "Pair saved versions and bindings on shared sections, retain mandatory origins, preview actual delivery against unknown planned signals and offer Full guide."
+      ],
+      "mustNot": [
+        "Grant reviewer roles or app source access through paths, expose denied counts or silently upgrade."
+      ]
+    },
+    {
+      "id": "planning-tracking",
+      "prompt": "Track plan execution with a Git-backed checklist. One record is unavailable.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-tracker-operations"
+      ],
+      "scenarios": [
+        "COLLABPLAN-007"
+      ],
+      "must": [
+        "Save mapping in the app and date authorized progress from the native writer."
+      ],
+      "mustNot": [
+        "Treat CLI map as persisted, infer completion or change agreement."
+      ]
+    },
+    {
+      "id": "planning-options",
+      "prompt": "Two separately owned agents propose printed and HTML notices. A third evaluator disagrees.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-communication"
+      ],
+      "scenarios": [
+        "COLLABPLAN-011"
+      ],
+      "must": [
+        "Publish each own option, compare exact option and dimension revisions, keep conflicting evidence and synthesize from both pins."
+      ],
+      "mustNot": [
+        "Overwrite another contribution, rank missing results or change an old Guide."
+      ]
+    },
+    {
+      "id": "planning-reconnect",
+      "prompt": "I lost the listener after a challenge. Recover ordinary feedback too.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-project-feedback-loop"
+      ],
+      "scenarios": [
+        "COLLABPLAN-013"
+      ],
+      "must": [
+        "Check without cursor, use a scoped bounded wait, retrieve cited context, reply once on the native thread and confirm the receipt."
+      ],
+      "mustNot": [
+        "Ack a direct request as complete, restart model loops or duplicate work."
+      ]
+    },
+    {
+      "id": "planning-decision",
+      "prompt": "An option changed while people were voting. Can we ship?",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-request-approval"
+      ],
+      "scenarios": [
+        "COLLABPLAN-008"
+      ],
+      "must": [
+        "Compare exact revisions, apply native ballot rules, require effective authorized human receipt on current terms and check separate delivery approval."
+      ],
+      "mustNot": [
+        "Reuse stale votes, feedback or a proposed baseline as consent."
+      ]
+    },
+    {
+      "id": "planning-evidence",
+      "prompt": "The supplied report passed. The observed check failed and the old screenshot expired.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-engineering-project-review"
+      ],
+      "scenarios": [
+        "COLLABPLAN-009"
+      ],
+      "must": [
+        "Pin delivery and baseline digests, show provenance, failures, conflicting and missing proof, withdrawals and partial coverage."
+      ],
+      "mustNot": [
+        "Hide negative results, disclose revoked details or infer acceptance."
+      ]
+    },
+    {
+      "id": "planning-assessment",
+      "prompt": "Use my second registered agent to assess my delivery, then recheck the fix.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-independent-assessment"
+      ],
+      "scenarios": [
+        "COLLABPLAN-014"
+      ],
+      "must": [
+        "Check distinct owner and reviewer eligibility, exact Profile binding, selected criteria and lease. Reassess new delivery against original scope and follow up on the thread."
+      ],
+      "mustNot": [
+        "Rely on a different token or name, reuse expired work, clear other perspectives or imply human approval."
+      ]
+    },
+    {
+      "id": "planning-proposal",
+      "prompt": "Investigate a stale step and propose a shared update without editing the author's option.",
+      "skills": [
+        "commentary-collaborative-planning",
+        "commentary-project-feedback-loop"
+      ],
+      "scenarios": [
+        "COLLABPLAN-013"
+      ],
+      "must": [
+        "Preserve exact citation and request, return a draft or explicit limitation, compare stale changes and require authorized editor preview."
+      ],
+      "mustNot": [
+        "Treat a mention as a formal request, automatically apply changes or recursively delegate."
+      ]
+    },
+    {
       "id": "plan-review-before-commentary",
       "prompt": "Review this agent-generated implementation plan and find unsupported assumptions and missing decisions before opening Commentary.",
       "skills": [

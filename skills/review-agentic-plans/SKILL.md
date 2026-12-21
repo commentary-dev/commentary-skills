@@ -7,6 +7,8 @@ description: Review an implementation plan, technical design, specification, or 
 
 Review the strategy before the wording. Preserve the author's goal and distinguish discoverable facts from product preferences.
 
+For each material outcome, ask what observation would disprove it, who can check it and what evidence would remain. Flag changes to agreed scope by stable step and criterion ID. Keep critique local unless asked to collaborate in Commentary, then use `commentary-collaborative-planning`.
+
 ## Review order
 
 1. Goal, audience, success criteria, scope, and non-goals.

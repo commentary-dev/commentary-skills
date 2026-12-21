@@ -2,6 +2,16 @@ import fs from "node:fs";
 import { readCatalogs, repoPath } from "./lib.mjs";
 
 const expectedIds = new Set([
+  "planning-solo",
+  "planning-lineage",
+  "planning-paths",
+  "planning-tracking",
+  "planning-options",
+  "planning-reconnect",
+  "planning-decision",
+  "planning-evidence",
+  "planning-assessment",
+  "planning-proposal",
   "projects-ordinary-review",
   "assurance-prose-injection",
   "assurance-expired-lease",
@@ -66,6 +76,7 @@ const expectedIds = new Set([
 ]);
 const skillNames = new Set(readCatalogs().skills.map((skill) => skill.name));
 const scenarioIds = new Set([
+  ...Array.from({ length: 15 }, (_, i) => `COLLABPLAN-${String(i + 1).padStart(3, "0")}`),
   ...Array.from({ length: 12 }, (_, i) => `CONSOLIDATION-${String(i + 1).padStart(3, "0")}`),
   "PROJECTREVIEW-002", "PROJECT-004", "CONSENSUS-005",
   "ASSURANCE-017", "PROJECTSKILL-001", "PROJECTAGENT-001",
@@ -88,9 +99,9 @@ for (const testCase of catalog.cases) {
     }
   }
   for (const name of testCase.skills) if (!skillNames.has(name)) throw new Error(`${testCase.id}: unknown skill ${name}.`);
-  if (/^(?:assurance|inbox|workspace|projects)-/u.test(testCase.id)
+  if (/^(?:planning|assurance|inbox|workspace|projects)-/u.test(testCase.id)
     && (!Array.isArray(testCase.scenarios) || !testCase.scenarios.length || testCase.scenarios.some((id) => !scenarioIds.has(id)))) {
-    throw new Error(`${testCase.id}: scenarios must use maintained Inbox, Interaction, Workspace, Team, or related API/Draft coverage ids.`);
+    throw new Error(`${testCase.id}: scenarios must use maintained scenario ids.`);
   }
 }
 if (expectedIds.size) throw new Error(`Missing forward-test ids: ${[...expectedIds].join(", ")}`);

@@ -10,8 +10,10 @@ equivalent etag and idempotencyKey call parameters.
 
 1. Use human(input) with an exact Review target and recipient to request a
    response. Use the returned URL and stop at awaiting_human.
-2. Use requestAgent({reviewId, revisionId, assignedAgentId}) and a separate,
-   eligible assessor credential. Use assess({requestId, inspect}) to claim
+2. Use requestAgent({reviewId, revisionId, assignedAgentId, selection}) with a
+   separately eligible reviewer. Omit selection for ordinary assessment. For
+   focused work pass baselineRevisionId, criterionIds and any exact
+   profileVersionId and bindingId inside selection. Check both versions. Use assess({requestId, inspect}) to claim
    finite work. Report exact authorized materials, evidence revisions, actual
    coverage and limitations. An agent result records an attributed assessment.
 3. Use respond({findingId, body, revisionId, evidence, available}) to report

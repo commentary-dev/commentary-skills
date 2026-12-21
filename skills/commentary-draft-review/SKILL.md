@@ -7,6 +7,8 @@ description: Use Commentary draft reviews from an agent via the Commentary CLI f
 
 Use this skill to collaborate with a human reviewer on local text artifacts through Commentary draft reviews. Keep the local artifact as the source of truth unless the user explicitly asks to pull reviewed content back from Commentary.
 
+For a requested plan with shared alternatives or verification, use `commentary-collaborative-planning`. A planning Review can create its own private Markdown Draft without a Project. Reuse an existing Draft by exact revision when available. Syncing a file alone leaves the published Review and its agreement unchanged.
+
 Read `references/operating-surfaces.md` before choosing CLI, MCP, or a deliberate two-step handoff.
 
 ## Command Runner

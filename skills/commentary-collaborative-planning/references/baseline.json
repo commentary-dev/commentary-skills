@@ -1,0 +1,75 @@
+{
+  "revisionId": "v3",
+  "manifestSha256": "3333333333333333333333333333333333333333333333333333333333333333",
+  "selection": [
+    {
+      "reviewId": "notice",
+      "kind": "plan",
+      "id": "plan",
+      "revisionId": "v2",
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "expectations": {
+    "id": "set-3",
+    "reviewId": "notice",
+    "revisionId": "v3",
+    "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "items": [
+      {
+        "id": "privacy",
+        "kind": "criterion",
+        "text": "Hide the address.",
+        "method": "Inspect the notice.",
+        "mandatory": false,
+        "origin": {
+          "kind": "profile",
+          "profileId": "security",
+          "versionId": "pv-s",
+          "bindingId": "explicit:pv-s"
+        },
+        "criterionId": "hide-address",
+        "requirement": {
+          "id": "privacy-req",
+          "revisionId": "privacy-req-1",
+          "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      },
+      {
+        "id": "date",
+        "kind": "criterion",
+        "text": "Deadline is visible.",
+        "mandatory": false,
+        "origin": {
+          "kind": "local"
+        }
+      }
+    ],
+    "applications": [
+      {
+        "profileId": "security",
+        "versionId": "pv-s",
+        "bindingId": "explicit:pv-s",
+        "state": "applicable",
+        "reasons": [
+          "Confirmed delivery material"
+        ]
+      }
+    ]
+  },
+  "status": "agreed",
+  "decision": {
+    "id": "decision-1",
+    "revision": 2,
+    "phase": "closed"
+  },
+  "receipt": {
+    "ids": [
+      "human-1"
+    ],
+    "decisionId": "decision-1",
+    "revision": 2,
+    "outcomeId": "outcome-1"
+  }
+}

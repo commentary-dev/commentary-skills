@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commentary Collaborative Planning"
+  short_description: "Plan Reviews and verify delivery against agreement"
+  default_prompt: "Use $commentary-collaborative-planning to prepare a Review and identify the evidence needed to verify its agreed scope."

@@ -7,6 +7,8 @@ description: Perform an authorized finite Commentary agent assessment against ex
 
 Discover current authorized capabilities, select the granted workspace explicitly and inspect the exact assigned target. Source, Resource, grant and reviewer eligibility are independent checks; a name or another token does not establish independence. Do not change source authorizers to make a workflow pass.
 
+For focused verification check the implementation publisher and owner against the assigned reviewer. A different registered name or token under the same owner is insufficient. Bind `selection.baselineRevisionId`, exact `criterionIds` and any Profile version and binding to the delivery revision. Compare original and delivered requirements. Report failed, missing and contradictory evidence with limitations per criterion. Leave other criteria outstanding. After remediation, reassess the new exact target against the original scope and follow up in the native thread.
+
 Bind the exact Review version, manifest and optional Expectations digest. Discover deployed Review and assessment actions with explicit current consent. Commentary records an attributed agent report; eligible humans decide through a separate exact response request.
 
 Claim finite work with current ETag and a persistable exact-intent key. Retain the returned request/run/generation and private lease token. Heartbeat according to returned renewal/max deadlines. After crash refetch current status: replay an uncertain exact claim, or request an authorized new attempt after expiry. Never submit from an expired generation. Bound pages, events, polls, total inspection and request time; gaps require authorized resync. Stop on access loss or exhausted budgets.

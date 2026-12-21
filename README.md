@@ -87,6 +87,7 @@ codex plugin add commentary-research@commentary-skills
 
 - [Design Effective Interactions](docs/design-effective-interactions.md) improves durable questions, choices, notifications, consequences, and full Review handoffs.
 
+- [Collaborative Planning](skills/commentary-collaborative-planning/SKILL.md) covers standalone plans, comparison and scoped verification in the Review and Engineering Review bundles. Check deployed support before using candidate operations.
 - [Review Agentic Plans](skills/review-agentic-plans/SKILL.md) critiques intent, evidence, tradeoffs, risk, and decision completeness before execution.
 - [Design Effective Forms](skills/design-effective-forms/SKILL.md) improves question quality, accessibility, visual hierarchy, and responsible per-respondent adaptation.
 - [Form Result Visualizations](docs/commentary-form-result-visualizations.md) turns permitted result data into accessible explanations.

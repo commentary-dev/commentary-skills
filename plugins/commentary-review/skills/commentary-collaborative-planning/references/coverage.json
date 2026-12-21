@@ -1,0 +1,118 @@
+{
+  "baselineRevisionId": "v3",
+  "deliveryManifestSha256": "7777777777777777777777777777777777777777777777777777777777777777",
+  "agreement": "agreed",
+  "acceptance": "unrecorded",
+  "receiptIds": [],
+  "partial": false,
+  "nextOffset": null,
+  "agreementReceiptIds": [
+    "human-1"
+  ],
+  "responses": [],
+  "profiles": [
+    {
+      "application": {
+        "profileId": "security",
+        "versionId": "pv-s",
+        "bindingId": "explicit:pv-s",
+        "state": "applicable",
+        "reasons": [
+          "Confirmed delivery material"
+        ]
+      },
+      "changes": []
+    }
+  ],
+  "assessments": [
+    {
+      "resultId": "result-1",
+      "outcome": "findings",
+      "scope": "Security",
+      "requirementRevisionIds": [
+        "privacy-req-2"
+      ],
+      "materialRevisionIds": [
+        "draft-2"
+      ],
+      "findings": [
+        {
+          "id": "finding-1",
+          "state": "open",
+          "materialRevisionIds": [
+            "draft-2"
+          ],
+          "criterionIds": [
+            "privacy"
+          ]
+        }
+      ],
+      "independent": true,
+      "criteria": [
+        {
+          "id": "privacy",
+          "state": "failed"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "privacy",
+      "lineage": "changed",
+      "profileVersionIds": [
+        "pv-s"
+      ],
+      "assessmentIds": [
+        "result-1"
+      ],
+      "facts": [
+        "reported",
+        "failed"
+      ],
+      "truncated": false,
+      "records": [
+        {
+          "revisionId": "report-1",
+          "requirementRevisionId": "privacy-req-2",
+          "kind": "evidence",
+          "provenance": "reported",
+          "currency": "current",
+          "exact": true,
+          "result": "passed",
+          "suppliedReport": true
+        },
+        {
+          "revisionId": "failure-1",
+          "requirementRevisionId": "privacy-req-2",
+          "kind": "evidence",
+          "provenance": "observed",
+          "currency": "current",
+          "exact": true,
+          "result": "failed",
+          "negative": true
+        }
+      ],
+      "original": {
+        "text": "Hide the address.",
+        "method": "Inspect the notice.",
+        "mandatory": false,
+        "requirement": {
+          "id": "privacy-req",
+          "revisionId": "privacy-req-1",
+          "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      },
+      "current": {
+        "text": "Hide the address.",
+        "method": "Inspect the preview on a phone.",
+        "mandatory": false,
+        "requirement": {
+          "id": "privacy-req",
+          "revisionId": "privacy-req-2",
+          "sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+        }
+      }
+    }
+  ]
+}

@@ -7,6 +7,8 @@ description: Operate an existing GitHub pull-request or repository-document revi
 
 Use discovered Commentary MCP tools for supported provider-backed PR and repository-document reviews. Discover provider-specific capabilities; shared collaboration operations support GitHub and Azure DevOps ReviewRef identities. The CLI owns local Draft review files; it does not manage provider PR content.
 
+When a PR delivers a plan, pin its authorized provider revision as material on the same Review with `deliveryBaselineRevisionId`. Preview Profiles against actual source and compare coverage to the original agreement. Preserve native PR threads and gates separately from Review acceptance.
+
 ## Workflow
 
 1. Identify the provider, repository, PR or branch, file, and current revision.

@@ -1,0 +1,363 @@
+{
+  "solo": {
+    "operation": "createReview",
+    "input": {
+      "workspaceId": "workspace",
+      "title": "Cancellation notice",
+      "planningNarrative": "Can readers find the cancellation date?"
+    }
+  },
+  "revision": {
+    "operation": "reviseReview",
+    "input": {
+      "reviewId": "notice",
+      "targets": [
+        {
+          "resource": {
+            "type": "draft_review",
+            "id": "notice-draft"
+          },
+          "revisionId": "draft-1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "plan": {
+        "title": "Notice",
+        "narrative": "Test before mailing.",
+        "predecessor": "v1",
+        "reason": "Check phone layouts first.",
+        "steps": [
+          {
+            "id": "inspect",
+            "title": "Inspect",
+            "description": "Check phone layout."
+          },
+          {
+            "id": "print",
+            "title": "Print",
+            "description": "Print a sample.",
+            "dependencies": [
+              "inspect"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "changes": {
+    "operation": "previewReviewExpectations",
+    "input": {
+      "reviewId": "notice",
+      "revisionId": "v2",
+      "planning": true,
+      "priorReviewVersionId": "v1",
+      "items": [
+        {
+          "kind": "criterion",
+          "priorId": "date",
+          "text": "Deadline is visible.",
+          "method": "Observe on a phone.",
+          "scope": [
+            {
+              "reviewId": "notice",
+              "kind": "step",
+              "id": "inspect",
+              "revisionId": "v2",
+              "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            }
+          ],
+          "evidenceGuidance": "Redacted recording"
+        },
+        {
+          "kind": "criterion",
+          "text": "A reader can cancel by phone."
+        },
+        {
+          "kind": "criterion",
+          "priorId": "plain",
+          "text": "Use plain language."
+        }
+      ],
+      "withdrawals": [
+        {
+          "priorId": "color",
+          "rationale": "Printing is monochrome."
+        }
+      ],
+      "profileVersions": [
+        {
+          "profileId": "security",
+          "versionId": "pv-s"
+        }
+      ],
+      "profileLineage": [
+        {
+          "priorId": "privacy",
+          "profileId": "security",
+          "versionId": "pv-s",
+          "bindingId": "explicit:pv-s",
+          "criterionId": "hide-address"
+        }
+      ]
+    }
+  },
+  "print": {
+    "operation": "publishReviewComparison",
+    "input": {
+      "reviewId": "notice",
+      "content": {
+        "kind": "alternative",
+        "title": "Printed notice",
+        "summary": "Place the date first."
+      }
+    }
+  },
+  "web": {
+    "operation": "publishReviewComparison",
+    "input": {
+      "reviewId": "notice",
+      "content": {
+        "kind": "alternative",
+        "title": "HTML notice",
+        "summary": "Place the date first."
+      }
+    }
+  },
+  "challenge": {
+    "operation": "publishReviewComparison",
+    "input": {
+      "reviewId": "notice",
+      "content": {
+        "kind": "evaluation",
+        "option": {
+          "reviewId": "notice",
+          "kind": "alternative",
+          "id": "web",
+          "revisionId": "web-1",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        },
+        "dimension": {
+          "reviewId": "notice",
+          "kind": "dimension",
+          "id": "deadline",
+          "revisionId": "deadline-1",
+          "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+        },
+        "conclusion": "Uncertain",
+        "rationale": "Mobile observation missing. Check before release."
+      }
+    }
+  },
+  "synthesis": {
+    "operation": "publishReviewComparison",
+    "input": {
+      "reviewId": "notice",
+      "content": {
+        "kind": "alternative",
+        "title": "Combined notice",
+        "summary": "Provide both formats.",
+        "inputs": [
+          {
+            "reviewId": "notice",
+            "kind": "alternative",
+            "id": "web",
+            "revisionId": "web-1",
+            "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          {
+            "reviewId": "notice",
+            "kind": "alternative",
+            "id": "print",
+            "revisionId": "print-1",
+            "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+          }
+        ]
+      }
+    }
+  },
+  "reply": {
+    "operation": "writeReviewRoom",
+    "input": {
+      "reviewId": "notice",
+      "revision": "v3",
+      "action": "send",
+      "thread": "discussion",
+      "message": "Mobile observation missing. Check before release.",
+      "citations": [
+        {
+          "kind": "planning",
+          "revision": "v3",
+          "resource": "cell",
+          "entry": "web-1",
+          "dimension": "deadline-1"
+        }
+      ],
+      "mentions": [],
+      "retry": "reply-1",
+      "work": {
+        "phase": "draft",
+        "kind": "challenge",
+        "target": {
+          "kind": "planning",
+          "revision": "v3",
+          "resource": "cell",
+          "entry": "web-1",
+          "dimension": "deadline-1"
+        },
+        "requestId": "request-1",
+        "title": "Phone test",
+        "body": "Mobile observation missing. Check before release.",
+        "outcome": "limited"
+      }
+    }
+  },
+  "delivery": {
+    "operation": "reviseReview",
+    "input": {
+      "reviewId": "notice",
+      "targets": [
+        {
+          "resource": {
+            "type": "draft_review",
+            "id": "notice-draft"
+          },
+          "revisionId": "draft-2",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ],
+      "deliveryBaselineRevisionId": "v3"
+    }
+  },
+  "failure": {
+    "operation": "attachProjectEvidence",
+    "input": {
+      "context": {
+        "type": "project_review_session",
+        "id": "notice"
+      },
+      "title": "Address visible in preview",
+      "targets": [
+        {
+          "resource": {
+            "type": "draft_review",
+            "id": "notice-draft"
+          },
+          "revisionId": "draft-2",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ],
+      "result": "failed",
+      "relations": [
+        {
+          "kind": "requirement",
+          "revisionId": "privacy-req-2"
+        }
+      ]
+    }
+  },
+  "focused": {
+    "operation": "getReview",
+    "input": {
+      "reviewId": "notice",
+      "revisionId": "v4",
+      "coverage": {
+        "baselineRevisionId": "v3",
+        "profileVersionId": "pv-s",
+        "limit": 20
+      }
+    }
+  },
+  "complete": {
+    "operation": "getReview",
+    "input": {
+      "reviewId": "notice",
+      "revisionId": "v4",
+      "coverage": {
+        "baselineRevisionId": "v3",
+        "limit": 20
+      }
+    }
+  },
+  "assessment": {
+    "operation": "requestReviewAgentAssessment",
+    "input": {
+      "reviewId": "notice",
+      "revisionId": "v4",
+      "assignedAgentId": "agt_reviewer",
+      "selection": {
+        "baselineRevisionId": "v3",
+        "criterionIds": [
+          "privacy"
+        ],
+        "profileVersionId": "pv-s",
+        "bindingId": "explicit:pv-s"
+      }
+    }
+  },
+  "result": {
+    "operation": "completeReviewAssessment",
+    "input": {
+      "requestId": "assessment-1",
+      "runId": "run-1",
+      "leaseToken": "placeholder",
+      "generation": 1,
+      "submission": {
+        "outcome": "findings",
+        "summary": "Preview exposes an address despite a reported pass.",
+        "findings": [
+          {
+            "severity": "major",
+            "concern": "Address visible",
+            "remediation": "Redact the preview.",
+            "materialRevisionIds": [
+              "draft-2"
+            ],
+            "criterionIds": [
+              "privacy"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "kind": "evidence",
+            "id": "report",
+            "revisionId": "failure-1",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        ],
+        "coverage": {
+          "state": "complete",
+          "materialRevisionIds": [
+            "draft-2"
+          ],
+          "requirementRevisionIds": [
+            "privacy-req-2"
+          ],
+          "limitations": "Security only. Product deadline observation missing.",
+          "criteria": [
+            {
+              "id": "privacy",
+              "state": "failed"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reassessment": {
+    "operation": "requestReviewAgentAssessment",
+    "input": {
+      "reviewId": "notice",
+      "revisionId": "v5",
+      "assignedAgentId": "agt_reviewer",
+      "selection": {
+        "baselineRevisionId": "v3",
+        "criterionIds": [
+          "privacy"
+        ],
+        "profileVersionId": "pv-s",
+        "bindingId": "explicit:pv-s"
+      }
+    }
+  }
+}

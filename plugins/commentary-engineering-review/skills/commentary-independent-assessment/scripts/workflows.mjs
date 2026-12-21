@@ -69,9 +69,9 @@ export function createWorkflows({ call, workspaceId, intent, journal = {}, persi
       const request = (await write("human-request", "requestReviewResponse", input, current)).data;
       return { outcome: "awaiting_human", request };
     },
-    async requestAgent({ reviewId, revisionId, assignedAgentId = null }) {
+    async requestAgent({ reviewId, revisionId, assignedAgentId = null, selection }) {
       const current = await currentReview(reviewId, revisionId);
-      return (await write("agent-request", "requestReviewAgentAssessment", { reviewId, revisionId, assignedAgentId }, current)).data;
+      return (await write("agent-request", "requestReviewAgentAssessment", { reviewId, revisionId, assignedAgentId, selection }, current)).data;
     },
     async assess({ requestId, inspect }) {
       const current = await read("getReviewAgentAssessment", { requestId });

@@ -1,6 +1,6 @@
 {
   "name": "commentary-skills",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "repository": "https://github.com/commentary-dev/commentary-skills",
   "license": "MIT",
   "skills": [
@@ -57,7 +57,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.2.3",
+      "version": "0.2.4",
       "summary": "Request a human Decision bound to an exact proposal and consequence.",
       "slug": "commentary-request-approval",
       "description": "Request and validate a human Commentary Inbox approval for one exact immutable proposal, action, consequence, and current approval policy. Use for durable execution gates including team chains; not ordinary questions or agent-written Decisions.",
@@ -78,7 +78,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.2.2",
+      "version": "0.2.3",
       "summary": "Address durable feedback with a new immutable Interaction revision.",
       "slug": "commentary-submit-revision",
       "description": "Submit an immutable Commentary Interaction revision after revision-bound feedback or an explicit proposal change, preserving provenance and invalidating old action approvals. Do not revise for ordinary discussion or future-facing guidance alone.",
@@ -204,7 +204,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Use the Commentary CLI for live collaborative review of local text artifacts.",
       "slug": "commentary-draft-review",
       "description": "Use Commentary draft reviews from an agent via the Commentary CLI for live collaborative review of Markdown, MDX, HTML, and plain text artifacts. Trigger this skill when a user asks to create, draft, edit, revise, share, or review a blog post, spec, proposal, report, documentation page, or other text artifact with Commentary; when they mention Commentary draft reviews, live comments, watch-comment, review it with commentary, or using an agent and human reviewer together; and when the agent needs to set up authentication, create/sync/watch/share a review, read or wait for comments, reply to comments, resolve threads, manage comments by other reviewers, or decide whether to use the CLI or an already-installed Commentary MCP server.",
@@ -246,7 +246,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.4",
+      "version": "0.1.5",
       "summary": "Operate rendered GitHub PR reviews with explicit provider and revision boundaries.",
       "slug": "commentary-pr-review",
       "description": "Operate an existing GitHub pull-request or repository-document review through Commentary MCP, with explicit discovery of provider support. Use when an agent must inspect rendered files, list or address review threads, preserve provider permissions, check revision-specific approval gates, or continue PR work without duplicating the workflow through the Commentary CLI.",
@@ -267,7 +267,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Review agent-generated plans for intent, evidence, risk, and decision completeness.",
       "slug": "review-agentic-plans",
       "description": "Review an implementation plan, technical design, specification, or agent-generated proposal for intent, evidence, tradeoffs, risk, and decision completeness. Use before execution when a plan needs substantive critique; do not activate merely to proofread prose or operate Commentary tools.",
@@ -477,7 +477,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Create portable Trackers and native views.",
       "slug": "commentary-tracker-creation",
       "description": "Create and validate portable Commentary Tracker schemas, initial records and native view mappings; not Forms submissions or human approval records.",
@@ -498,7 +498,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Edit Trackers with explicit conflict recovery.",
       "slug": "commentary-tracker-operations",
       "description": "Query and conditionally edit Commentary Tracker records, views and schemas, or reconcile portable Git proposals; not provider authority migration or human Decisions.",
@@ -561,7 +561,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Prepare exact Reviews with optional guidance and honest evidence.",
       "slug": "commentary-engineering-project-review",
       "description": "Prepare or inspect an exact engineering Review with optional expectations, ordered material and truthful evidence; compare immutable versions and request scoped human feedback or response.",
@@ -582,7 +582,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.2",
+      "version": "0.1.3",
       "summary": "Revise feedback without carrying acceptance.",
       "slug": "commentary-project-feedback-loop",
       "description": "Answer Review conversations or run a dedicated always-on Review responder. Address exact Commentary feedback and request scoped human responses.",
@@ -687,7 +687,7 @@
         "claude-code",
         "openclaw"
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Assess exact Review or Change targets with finite leases.",
       "slug": "commentary-independent-assessment",
       "description": "Perform an authorized finite Commentary agent assessment against exact Review expectations and exact source, recover leases and publish attributed results; never human Decisions or deployment approval.",
@@ -695,6 +695,27 @@
         "display_name": "Commentary Independent Assessment",
         "short_description": "Assess exact Review scope with finite leases",
         "default_prompt": "Use $commentary-independent-assessment to assess this exact authorized Review or Change target."
+      }
+    },
+    {
+      "name": "commentary-collaborative-planning",
+      "displayName": "Commentary Collaborative Planning",
+      "category": "projects-technical",
+      "source": "skills/commentary-collaborative-planning",
+      "targets": [
+        "codex",
+        "copilot",
+        "claude-code",
+        "openclaw"
+      ],
+      "version": "0.1.0",
+      "summary": "Plan a Review, compare contributions and verify delivery against exact agreement.",
+      "slug": "commentary-collaborative-planning",
+      "description": "Use when asked to plan in a Commentary Review, compare independent proposals, request agreement or verify delivery against a prior baseline. Keep local critique and ordinary document comments in their existing workflows.",
+      "interface": {
+        "display_name": "Commentary Collaborative Planning",
+        "short_description": "Plan Reviews and verify delivery against agreement",
+        "default_prompt": "Use $commentary-collaborative-planning to prepare a Review and identify the evidence needed to verify its agreed scope."
       }
     }
   ],
@@ -707,7 +728,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.4.0",
+      "version": "0.4.1",
       "description": "Design and triage Inbox requests, validate exact approvals, follow human-confirmed Reviews, and discover authorized workspace work.",
       "category": "productivity",
       "tags": [
@@ -740,7 +761,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.6.0",
+      "version": "0.7.0",
       "description": "Operate Commentary review workflows and improve agent-generated plans with evidence-based review practices.",
       "category": "review",
       "tags": [
@@ -754,6 +775,7 @@
         "commentary-live-preview-review",
         "commentary-pr-review",
         "review-agentic-plans",
+        "commentary-collaborative-planning",
         "commentary-workspace",
         "commentary-communication"
       ],
@@ -825,7 +847,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.3.0",
+      "version": "0.3.1",
       "description": "Organize optional Projects, create and operate portable Trackers, and build scoped custom renderers with effective native-first tracking practice.",
       "category": "productivity",
       "tags": [
@@ -856,7 +878,7 @@
         "copilot",
         "codex"
       ],
-      "version": "0.3.0",
+      "version": "0.4.0",
       "description": "Publish rendered walkthroughs, review exact source and honest evidence, explain tradeoffs, and recover native feedback with eligible human acceptance.",
       "category": "review",
       "tags": [
@@ -877,6 +899,7 @@
         "commentary-request-approval",
         "commentary-submit-revision",
         "review-agentic-plans",
+        "commentary-collaborative-planning",
         "commentary-workspace",
         "commentary-communication"
       ],

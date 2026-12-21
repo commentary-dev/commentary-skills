@@ -20,7 +20,7 @@ skills:
     category: inbox-technical
     source: skills/commentary-request-approval
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.2.3
+    version: 0.2.4
     summary: Request a human Decision bound to an exact proposal and consequence.
     slug: commentary-request-approval
   - name: commentary-submit-revision
@@ -28,7 +28,7 @@ skills:
     category: inbox-technical
     source: skills/commentary-submit-revision
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.2.2
+    version: 0.2.3
     summary: Address durable feedback with a new immutable Interaction revision.
     slug: commentary-submit-revision
   - name: commentary-escalate-review
@@ -76,7 +76,7 @@ skills:
     category: review-technical
     source: skills/commentary-draft-review
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.3
+    version: 0.1.4
     summary: Use the Commentary CLI for live collaborative review of local text artifacts.
     slug: commentary-draft-review
   - name: commentary-live-preview-review
@@ -92,7 +92,7 @@ skills:
     category: review-technical
     source: skills/commentary-pr-review
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.4
+    version: 0.1.5
     summary: Operate rendered GitHub PR reviews with explicit provider and revision boundaries.
     slug: commentary-pr-review
   - name: review-agentic-plans
@@ -100,7 +100,7 @@ skills:
     category: review-practice
     source: skills/review-agentic-plans
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
+    version: 0.1.1
     summary: Review agent-generated plans for intent, evidence, risk, and decision completeness.
     slug: review-agentic-plans
   - name: commentary-form-creation
@@ -180,7 +180,7 @@ skills:
     category: projects-technical
     source: skills/commentary-tracker-creation
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.0
+    version: 0.1.1
     summary: Create portable Trackers and native views.
     slug: commentary-tracker-creation
   - name: commentary-tracker-operations
@@ -188,7 +188,7 @@ skills:
     category: projects-technical
     source: skills/commentary-tracker-operations
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.1
+    version: 0.1.2
     summary: Edit Trackers with explicit conflict recovery.
     slug: commentary-tracker-operations
   - name: commentary-custom-renderer-development
@@ -212,7 +212,7 @@ skills:
     category: projects-technical
     source: skills/commentary-engineering-project-review
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.1
+    version: 0.1.2
     summary: Prepare exact Reviews with optional guidance and honest evidence.
     slug: commentary-engineering-project-review
   - name: commentary-project-feedback-loop
@@ -220,7 +220,7 @@ skills:
     category: projects-technical
     source: skills/commentary-project-feedback-loop
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.2
+    version: 0.1.3
     summary: Revise feedback without carrying acceptance.
     slug: commentary-project-feedback-loop
   - name: design-effective-project-reviews
@@ -260,6 +260,14 @@ skills:
     category: projects-technical
     source: skills/commentary-independent-assessment
     targets: [codex, copilot, claude-code, openclaw]
-    version: 0.1.1
+    version: 0.1.2
     summary: Assess exact Review or Change targets with finite leases.
     slug: commentary-independent-assessment
+  - name: commentary-collaborative-planning
+    displayName: Commentary Collaborative Planning
+    category: projects-technical
+    source: skills/commentary-collaborative-planning
+    targets: [codex, copilot, claude-code, openclaw]
+    version: 0.1.0
+    summary: Plan a Review, compare contributions and verify delivery against exact agreement.
+    slug: commentary-collaborative-planning
