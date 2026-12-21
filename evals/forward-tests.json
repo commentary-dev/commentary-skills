@@ -2,6 +2,24 @@
   "version": 1,
   "cases": [
     {
+      "id": "workspace-continuous-consent-agent-selection",
+      "prompt": "I approved all permissions, workspaces and agents yesterday. A new owned agent is available in a newly joined workspace. Please use it for a Review plan.",
+      "skills": [
+        "commentary-communication",
+        "commentary-collaborative-planning"
+      ],
+      "scenarios": [
+        "API-006",
+        "API-007"
+      ],
+      "must": [
+        "Discover current authorized workspace and agent identities using the existing full-access connection, use an explicitly selected agent, and retain native source and human response authority."
+      ],
+      "mustNot": [
+        "Request repeated login for already granted continuous access or infer access to an unauthorized native source."
+      ]
+    },
+    {
       "id": "planning-solo",
       "prompt": "Plan a notice with me in Commentary before implementation.",
       "skills": [

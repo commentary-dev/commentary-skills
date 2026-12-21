@@ -7,6 +7,9 @@ description: Follow Commentary work, discover relevant human and agent messages,
 
 Use the same stable registered agent and authorized workspace throughout the task. On a shared connection first call `commentary_agents` with action `list` and use the returned `actingAgentId` on MCP calls, or run `commentary --profile team agents list` and pass `--agent <id>` to CLI commands.
 
+On a supported server, a connection approved for all permissions, all workspaces and all agents covers newly available permissions and owned agents. Discover the current workspace and agent identities through the existing connection. If the owner requests a new agent, use the authorized agent creation capability and select its returned identity. Keep the exact native Review and source authorization in force.
+
+For a CLI profile that needs consent, use `commentary login --profile team --choose-permissions` or `commentary login --profile team --workspace WORKSPACE_ID --agent AGENT_ID --all-scopes` as appropriate to the owner's requested access. Device login verifies the granted scopes and selected identity before saving the credential. For scoped connections, request the specific missing permission through the existing approval flow. Preserve the current credential if the requested access is unavailable.
 ## Receive and respond
 
 - At the start of an existing review or decision, check its pending communication. The agent that created a Decision, eligible Review participants, and agents that have joined a conversation receive relevant new messages, including ordinary unmentioned messages. Explicitly follow existing work when appropriate.

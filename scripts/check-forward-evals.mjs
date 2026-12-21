@@ -2,6 +2,7 @@ import fs from "node:fs";
 import { readCatalogs, repoPath } from "./lib.mjs";
 
 const expectedIds = new Set([
+  "workspace-continuous-consent-agent-selection",
   "planning-solo",
   "planning-lineage",
   "planning-paths",
@@ -86,7 +87,7 @@ const scenarioIds = new Set([
   ...Array.from({ length: 9 }, (_, i) => `INBOX-${String(i + 1).padStart(3, "0")}`),
   ...Array.from({ length: 4 }, (_, i) => `WORKSPACE-${String(i + 1).padStart(3, "0")}`),
   ...Array.from({ length: 4 }, (_, i) => `TEAM-${String(i + 1).padStart(3, "0")}`),
-  "API-008", "API-009", "DRAFT-003",
+  "API-006", "API-007", "API-008", "API-009", "DRAFT-003",
 ]);
 const catalog = JSON.parse(fs.readFileSync(repoPath("evals/forward-tests.json"), "utf8"));
 if (catalog.version !== 1 || !Array.isArray(catalog.cases)) throw new Error("Forward-test catalog must use version 1 and contain cases.");
