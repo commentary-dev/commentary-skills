@@ -9,7 +9,7 @@ Two registered agents with separate owners and contributor access propose a prin
 
 ## Native work and recovery
 
-Start formal directed work in the app with an eligible participant and appropriate audience. In HTTP v1 the CLI send with --request-agent creates a cited mention. Structured work drafts are replies only. Use `reviews room write REVIEW --file reply.json` with action send, original revision and thread, title, message and fresh retry ID, plus --reply-to MESSAGE_ID, --work-kind challenge and --cite with the original citation. A cell citation looks like this.
+Start directed work in the app with an eligible participant and appropriate audience. When explicitly requested by the owner and granted Interaction creation consent, an editable Review contributor can use `reviews room request REVIEW --file request.json --idempotency-key KEY`. Include revision, thread, message, citations, recipientId and work with phase request, kind and exact target. Only eligible humans trigger the dedicated responder. The CLI send with --request-agent creates an ordinary cited mention. Use `reviews room write REVIEW --file reply.json` with action send, original revision and thread, title, message and fresh retry ID, plus --reply-to MESSAGE_ID, --work-kind challenge and --cite with the original citation. A cell citation looks like this.
 
 ```json
 {"kind":"planning","revision":"v3","resource":"cell","entry":"option-revision","dimension":"dimension-revision"}

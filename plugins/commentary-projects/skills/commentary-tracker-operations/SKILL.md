@@ -7,7 +7,7 @@ description: Query and conditionally edit Commentary Tracker records, views and 
 
 Read schema and permissions, query bounded pages with opaque cursors, and read exact record versions before editing. Patch only provided values; use unset for optional fields, not null. Bulk operations must inspect every result; a successful subset is not a successful batch. Reordering has its own version/rank preconditions and must preserve concurrent moves.
 
-For plan steps, `reviews plan map` only previews a local pairing. Save or remove mappings in the app through Track progress. Date the authorized record status and use its native writer. Unlinked, missing, denied, stale or archived records cannot establish completion. Progress changes leave plan agreement intact.
+For plan steps, use Track progress in the Review or read the exact mapping version with `reviews plan progress REVIEW --revision-id VERSION`. Use `reviews plan map`, `track` or `unmap` with the Review revision, current mapping version, selected stable step IDs and exact retry key. Map an existing authorized Tracker record or create a checklist only when requested. Date the authorized record status and use its native writer. Unlinked, missing, denied, stale or archived records cannot establish completion. Progress changes leave plan agreement intact.
 
 Preview schema evolution and imports; inspect incompatible fields, dropped values and references before explicit apply. Keep canonical exports and stable ids. Human-only authority migration and source binding require a human path even when their schemas exist.
 

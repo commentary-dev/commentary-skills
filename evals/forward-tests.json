@@ -63,10 +63,10 @@
         "COLLABPLAN-007"
       ],
       "must": [
-        "Save mapping in the app and date authorized progress from the native writer."
+        "Read the exact mapping version, save an authorized native plan-to-Tracker link using a stable step ID and retry key, and date progress from the native writer."
       ],
       "mustNot": [
-        "Treat CLI map as persisted, infer completion or change agreement."
+        "Claim a mapping was persisted without a successful native receipt, infer completion or change agreement."
       ]
     },
     {
@@ -165,7 +165,7 @@
         "COLLABPLAN-013"
       ],
       "must": [
-        "Preserve exact citation and request, return a draft or explicit limitation, compare stale changes and require authorized editor preview."
+        "Use owner-directed explicit Interaction creation consent for formal agent requests. Preserve exact citation and request, return a draft or explicit limitation, compare stale changes and require authorized editor preview."
       ],
       "mustNot": [
         "Treat a mention as a formal request, automatically apply changes or recursively delegate."
