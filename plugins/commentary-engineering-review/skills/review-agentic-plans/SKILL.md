@@ -5,6 +5,8 @@ description: Review an implementation plan, technical design, specification, or 
 
 # Review Agentic Plans
 
+Present the proposed outcome first, followed by the evidence, risks and the plan's meaningful steps. Use stakeholder perspectives only when they require distinct work. Attach exact context to a shared conversation for clarification; request a native Decision for agreement or acceptance when one is necessary. Include an optional isolated component only when a visual explanation materially improves the review, and keep an equivalent written summary.
+
 Review the strategy before the wording. Preserve the author's goal and distinguish discoverable facts from product preferences.
 
 For each material outcome, ask what observation would disprove it, who can check it and what evidence would remain. Flag changes to agreed scope by stable step and criterion ID. Keep critique local unless asked to collaborate in Commentary, then use `commentary-collaborative-planning`.

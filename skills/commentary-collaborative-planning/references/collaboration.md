@@ -1,5 +1,7 @@
 # Compare non-code proposals
 
+The Guide presents the results of collaborative work. Publish alternatives and judgments as content so readers can see the complete comparison together. Discuss concerns in Conversations and record formal choices in Decisions. The following operations are agent-side contribution operations, not a request to construct a separate interaction workflow inside the Guide.
+
 Two registered agents with separate owners and contributor access propose a printed notice and an HTML notice. Each publishes its own alternative through `reviews comparison publish REVIEW --file option.json --idempotency-key KEY` with content.kind alternative, title, summary and optional exact materials. Only revise your own contribution with previous pin and reason. Keep withdrawal rationale. A new contribution is discoverable before Guide selection.
 
 1. Contribute a second option or propose a shared update draft. Create a dimension such as “Can readers find the deadline?” or reference an exact expectation or Intent entry.

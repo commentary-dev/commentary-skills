@@ -47,3 +47,24 @@ file or document. Request formal feedback or an exact human Decision through the
 Review’s response request, optionally directing the recipient to a reading path.
 Keep the returned revision, source digest, and response scope. Reconcile missing
 or revoked sources with the author and preserve the original references.
+
+## Optional interactive component
+
+When the deployed contract includes `ReviewComponentPlacement`, publish the
+client-only bundle using the exact package renderer publication workflow. Use
+the returned publication ID and digest, exact package revision and declared
+page anchor. Keep Tracker operations empty for an isolated Review component.
+Author a standalone `commentary-component` fenced JSON declaration with `id`,
+`title`, `publicationId`, `digest`, `packageId`, `packageRevisionId`, `anchorId`,
+`fallback` and declared `operations`. Use `commentary reviews components
+declaration --file placement.json` when the installed CLI exposes it. Include
+a written fallback that conveys the important findings without the frame.
+
+Use the regular native Guide revision or Decision alternative publication.
+The optional SDK can read the permitted context, attach that context to the
+native conversation or open an authorized native resource. Keep questions in
+Conversations and human acceptance, decisions, evidence and Tracker writes in
+their respective native controls. Do not place external scripts, remote network
+requests, credentials or unrestricted URLs inside the component. Use the
+ordinary written guide if the published component or current authority is
+unavailable. Publishing a new bundle never changes a historical placement.

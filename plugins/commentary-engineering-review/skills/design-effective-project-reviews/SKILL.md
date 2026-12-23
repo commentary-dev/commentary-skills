@@ -13,6 +13,8 @@ Give a PM a readable outcome, examples, risks and open questions. Give an engine
 
 Group review jobs by coherent question or outcome. Keep execution progress, authored claims, independent verification and human acceptance separate. A package existing or a Tracker row marked done answers none of the other questions. Describe uncertainty where the evidence ends.
 
+Lead with the author's proposal and supporting evidence. Use a focused response request for an actual decision, and contextual Conversations for reviewer questions. Choose a custom interactive component only when it substantially improves understanding. Retain a concise written Markdown explanation and exact source reference for every component. Discover deployed renderer publication and placement support before relying on it; use the ordinary guide when unavailable.
+
 Use original Resources and app-native threads for discussion; linking a private Resource does not grant access. If publication or revision handling is requested, use commentary-review-package-creation and commentary-project-feedback-loop when installed. Otherwise prepare portable artifacts and disclose missing tools.
 
 Read [authored guides and conversations](references/authored-guides.md) for exact guide markup and collaboration. Read [review design](references/review-design.md) for audience/depth choices and [worked example](references/worked-example.md) for a PM/engineering handoff.
