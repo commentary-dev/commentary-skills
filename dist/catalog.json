@@ -1,6 +1,6 @@
 {
   "name": "commentary-skills",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "repository": "https://github.com/commentary-dev/commentary-skills",
   "license": "MIT",
   "skills": [
@@ -228,7 +228,7 @@
       "version": "0.1.2",
       "summary": "Set up Commentary Live Preview Reviews and address live web app comments.",
       "slug": "commentary-live-preview-review",
-      "description": "Set up and use Commentary Live Preview Reviews for web apps through the Commentary review SDK and MCP. Trigger this skill when a user wants to add @commentary-dev/review-sdk or the Commentary CDN SDK to a React, Next.js, Vite, Vue, Svelte, Angular, Astro, static HTML, or other browser app; launch a localhost or deployed live preview review; listen for Web App Review comments through the Commentary MCP server; address selected-element comments; resolve review threads; handle localhost immediate feedback; or apply deployed-review rules based on review owner, current user, comment author, and agent alias tags.",
+      "description": "Set up and use Commentary Live Preview Reviews for web apps through the Commentary review SDK and MCP. Trigger this skill when a user wants to add @commentary-dev/sdk/live-preview or the Commentary CDN SDK to a React, Next.js, Vite, Vue, Svelte, Angular, Astro, static HTML, or other browser app; launch a localhost or deployed live preview review; listen for Web App Review comments through the Commentary MCP server; address selected-element comments; resolve review threads; handle localhost immediate feedback; or apply deployed-review rules based on review owner, current user, comment author, and agent alias tags.",
       "interface": {
         "display_name": "Commentary Live Preview Review",
         "short_description": "SDK setup and live app comments",

@@ -1,6 +1,6 @@
 # Capability-broker renderer
 
-Use @commentary-dev/tracker-sdk 0.1.0 only after deployed commentary-tracker-v1 negotiation. Read the public SDK declaration for exact constructor/transport options; do not create an Agent SDK client in a frame. The validated example in examples/projects/renderer.mjs accepts an already connected SDK controller, reads getPermissions/getSchema/queryRecords, handles diagnostics, and tears down via destroy.
+Use @commentary-dev/sdk/tracker only after deployed commentary-tracker-v1 negotiation. Read the public SDK declaration for exact constructor/transport options; do not create an Agent SDK client in a frame. The validated example in examples/projects/renderer.mjs accepts an already connected SDK controller, reads getPermissions/getSchema/queryRecords, handles diagnostics, and tears down via destroy.
 
 Host handshake pins source window, version/channel, random mount nonce and correlation. Use exact configured origins; opaque frames also require window/channel/nonce checks. Reject origin/nonce mismatch, stale mounts, oversized messages and ungranted operations. Never use wildcard origin, allow-same-origin to bypass the sandbox, cookies or bearer credentials. Broker calls recheck current access.
 

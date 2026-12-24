@@ -20,7 +20,7 @@ Verify receiver signatures/timestamps against the current public webhook contrac
 
 ## Agent SDK
 
-Use `@commentary-dev/agent-sdk` for code integration only when the installed published package and configured server expose the needed binding. Discover OpenAPI capabilities and inspect actual methods/types; SDK coverage is not automatically CLI/MCP coverage.
+Use `@commentary-dev/sdk/agent` for code integration only when the installed published package and configured server expose the needed binding. Discover OpenAPI capabilities and inspect actual methods/types; SDK coverage is not automatically CLI/MCP coverage.
 
 Supply credentials externally; never bundle long-lived bearer tokens in public browser code. Bound pagination/polling, support abort, and retain ETags/correlation/idempotency. Human feedback/guidance bindings require browser authentication, not agent writes. Validate current create envelopes `{ resource, content }` rather than copying an obsolete quick start.
 

@@ -27,7 +27,7 @@ evidence pins source provenance, composes a Session, defines an exact requiremen
 
 ## Renderer
 
-renderer.mjs accepts an already negotiated @commentary-dev/tracker-sdk controller, checks protocol/capabilities, reads bounded records and destroys the controller. Native fallback is explicit. The app SDK/security tests own actual window/origin/nonce attack enforcement; fixture controller tests do not prove deployed origin isolation.
+renderer.mjs accepts an already negotiated @commentary-dev/sdk/tracker controller, checks protocol/capabilities, reads bounded records and destroys the controller. Native fallback is explicit. The app SDK/security tests own actual window/origin/nonce attack enforcement; fixture controller tests do not prove deployed origin isolation.
 
 Core workflows remain Free. Renderer hosting/writeback/advanced evidence remain available Pro-preview without billing; discovered authorization and operational limits still apply.
 

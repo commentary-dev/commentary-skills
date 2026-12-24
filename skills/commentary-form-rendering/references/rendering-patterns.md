@@ -21,6 +21,6 @@ Use `data-commentary-field` for controls. Keep radio group names consistent. Con
 
 ## Live Preview custom renderer
 
-Load `@commentary-dev/forms-sdk` or the versioned Commentary Forms SDK only inside a customer-controlled review app with an exact allowed parent origin. Submit structured values through `window.CommentaryForms.submitForm`. Renderer metadata identifies the renderer but must not contain secrets or user content unrelated to the form.
+Load `@commentary-dev/sdk/forms` or the versioned Commentary Forms SDK only inside a customer-controlled review app with an exact allowed parent origin. Submit structured values through `window.CommentaryForms.submitForm`. Renderer metadata identifies the renderer but must not contain secrets or user content unrelated to the form.
 
 Use `renderAdaptiveState` and `clearAdaptiveState` for adaptive waiting and phase transitions. The renderer presents generated sections for the current submission instance; it does not rewrite the shared source contract.
