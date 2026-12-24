@@ -10,7 +10,7 @@ Keep the Form Contract authoritative for field ids, validation, required rules, 
 - Native standalone contract when standard rendering is sufficient.
 - Markdown or MDX embed when the form belongs inside explanatory content.
 - Static HTML for custom layout without customer JavaScript.
-- Live Preview custom renderer only for a customer-owned interactive application.
+- For a customer-owned Live Preview custom renderer, use `@commentary-dev/sdk/forms` in a bundle or the [pinned Forms script](https://cdn.jsdelivr.net/npm/@commentary-dev/sdk@0.1.0/dist/forms/index.js) for plain HTML. Copy the matching integrity hash and origin settings from [Renderer patterns](references/rendering-patterns.md).
 
 Validate the contract through `commentary_forms validate_contract` and validate submitted values server-side. Static HTML must use declarative bindings and cannot rely on inline handlers or arbitrary scripts. A custom renderer must use the Forms SDK inside an origin-bound Live Preview Review and must never include tokens, cookies, local storage, or private review URLs in values or metadata.
 

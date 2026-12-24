@@ -1,6 +1,6 @@
 {
   "name": "@commentary-dev/commentary-skills",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Marketplace and canonical source for Commentary agent skills.",
   "license": "MIT",
   "private": true,

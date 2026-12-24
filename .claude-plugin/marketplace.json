@@ -6,9 +6,9 @@
   "description": "Commentary agent skills and platform plugins.",
   "metadata": {
     "description": "Commentary agent skills and platform plugins.",
-    "version": "0.10.1"
+    "version": "0.10.2"
   },
-  "version": "0.10.1",
+  "version": "0.10.2",
   "plugins": [
     {
       "name": "commentary-inbox",
